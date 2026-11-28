@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Apex Quantitative Engineering — Glass Vault v2.0</title>
+  <title>Apex Quantitative Engineering — Glass Vault v2.1</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -44,6 +44,32 @@
     .brand-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
     .header-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
+    /* Account Switcher Bar */
+    .account-bar {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
+    }
+    .acc-btn {
+      flex: 1 1 210px;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 11px; padding: 9px 13px; cursor: pointer; text-align: left;
+      transition: all 0.18s ease;
+    }
+    .acc-btn:hover { border-color: var(--border-strong); color: var(--text); }
+    .acc-btn.active {
+      background: #141f34; color: var(--text);
+      border-color: rgba(56, 189, 248, 0.55);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.2);
+    }
+    .acc-title { font-size: 12.5px; font-weight: 800; display: block; }
+    .acc-meta { font-size: 10.5px; color: var(--dim); display: block; margin-top: 1px; }
+    .acc-btn.active .acc-meta { color: var(--muted); }
+    .acc-tag {
+      font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 6px;
+      background: var(--card-elev); color: var(--muted); white-space: nowrap;
+    }
+    .acc-btn.active .acc-tag { background: var(--blue-soft); color: var(--blue); }
+
     .badge {
       padding: 5px 10px; border-radius: 99px; font-size: 11px; font-weight: 700;
       display: inline-flex; align-items: center; gap: 6px;
@@ -82,7 +108,7 @@
     .milestone-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 7px; font-size: 11.5px; }
     .milestone-track {
       position: relative; height: 8px; border-radius: 99px;
-      background: linear-gradient(90deg, rgba(251, 113, 133, 0.35) 0%, rgba(148, 163, 184, 0.16) 55.5%, rgba(52, 211, 153, 0.35) 100%);
+      background: linear-gradient(90deg, rgba(251, 113, 133, 0.35) 0%, rgba(148, 163, 184, 0.16) 50%, rgba(52, 211, 153, 0.35) 100%);
       overflow: visible;
     }
     .milestone-zero {
@@ -100,6 +126,7 @@
     /* Engine Split Cards */
     .engine-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 12px; }
     @media (min-width: 620px) { .engine-grid { grid-template-columns: repeat(2, 1fr); } }
+    .engine-grid.solo-mode { grid-template-columns: 1fr; }
     .engine-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
       padding: 12px 14px; display: flex; flex-direction: column; gap: 8px;
@@ -202,7 +229,7 @@
       .cal-day-meta { font-size: 8.5px; }
     }
 
-    /* Closed Trades: Desktop Table + Mobile Cards (Zero Horizontal Scroll, No Duplicate) */
+    /* Closed Trades: Desktop Table + Mobile Cards */
     .table-wrap { display: none; margin-top: 8px; }
     .mobile-deals { display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
     @media (min-width: 640px) {
@@ -251,12 +278,30 @@
     <header>
       <div>
         <div class="brand-title">APEX QUANTITATIVE ENGINEERING</div>
-        <div class="brand-sub">Glass Vault v2.0 &bull; Verified Algorithmic Portfolio #01 (XAUUSD &amp; NDX100 M1)</div>
+        <div class="brand-sub" id="brand-sub">Glass Vault v2.1 &bull; Verified Algorithmic Portfolio #01 (XAUUSD &amp; NDX100 M1)</div>
       </div>
       <div class="header-right">
         <span class="badge" id="sync-badge"><span class="badge-dot"></span><span id="sync-badge-text">SYNCING</span></span>
       </div>
     </header>
+
+    <!-- Multi-Account Switcher -->
+    <div class="account-bar" id="account-switcher">
+      <button class="acc-btn active" data-acc="fp" type="button">
+        <span>
+          <span class="acc-title">🏛️ Portfolio #01 &bull; FundingPips</span>
+          <span class="acc-meta">Gold v11.19B + Nasdaq v11.13A &bull; 10% Static</span>
+        </span>
+        <span class="acc-tag">2-Step $5K</span>
+      </button>
+      <button class="acc-btn" data-acc="bf" type="button">
+        <span>
+          <span class="acc-title">⚡ Portfolio #02 &bull; BrightFunded</span>
+          <span class="acc-meta">Solo Gold v11.06 Pro (C1–C4) &bull; 6% Trailing</span>
+        </span>
+        <span class="acc-tag">1-Step $1K</span>
+      </button>
+    </div>
 
     <!-- At-a-Glance Mirror Strip -->
     <div class="mirror-strip">
@@ -309,26 +354,26 @@
     <!-- Prop Firm Recovery & Milestone Track -->
     <div class="milestone-box">
       <div class="milestone-top">
-        <span style="font-weight:700;">🎯 Phase 1 Progress Track <span style="color:var(--muted); font-weight:600;" id="milestone-gap"></span></span>
+        <span style="font-weight:700;" id="milestone-title">🎯 Phase 1 Progress Track <span style="color:var(--muted); font-weight:600;" id="milestone-gap"></span></span>
         <span style="color:var(--muted);" id="shield-remaining">Max Loss Buffer: 10.0%</span>
       </div>
       <div class="milestone-track">
-        <div class="milestone-zero" title="0.0% Baseline"></div>
+        <div class="milestone-zero" id="milestone-zero" title="0.0% Baseline"></div>
         <div class="milestone-marker" id="milestone-marker" style="left: 55.55%;"></div>
       </div>
       <div class="milestone-scale">
-        <span style="color:var(--red);">-10.0% Max Shield</span>
+        <span style="color:var(--red);" id="scale-min">-10.0% Max Shield</span>
         <span>0.0% Baseline</span>
-        <span style="color:var(--green);">+8.0% Milestone</span>
+        <span style="color:var(--green);" id="scale-max">+8.0% Milestone</span>
       </div>
     </div>
 
-    <!-- Gold vs Nasdaq Split -->
-    <div class="engine-grid">
+    <!-- Engine Split Cards -->
+    <div class="engine-grid" id="engine-grid">
       <div class="engine-card" id="card-gold">
         <div class="engine-head">
           <span class="engine-name">🥇 Gold Scalper M1</span>
-          <span class="engine-tag">XAUUSD &bull; v11.19B</span>
+          <span class="engine-tag" id="gold-tag">XAUUSD &bull; v11.19B</span>
         </div>
         <div class="engine-stats">
           <div><div class="es-lbl">Return</div><div class="es-val" id="gold-pct">0.00%</div></div>
@@ -340,7 +385,7 @@
       <div class="engine-card" id="card-ndx">
         <div class="engine-head">
           <span class="engine-name">⚡ Nasdaq Scalper M1</span>
-          <span class="engine-tag">NDX100 &bull; v11.13A</span>
+          <span class="engine-tag" id="ndx-tag">NDX100 &bull; v11.13A</span>
         </div>
         <div class="engine-stats">
           <div><div class="es-lbl">Return</div><div class="es-val" id="ndx-pct">0.00%</div></div>
@@ -356,7 +401,7 @@
       <div class="filter-group" id="engine-filter">
         <button class="filter-btn active" data-filter="ALL" type="button">All Portfolio</button>
         <button class="filter-btn" data-filter="GOLD" type="button">🥇 Gold</button>
-        <button class="filter-btn" data-filter="NDX" type="button">⚡ Nasdaq</button>
+        <button class="filter-btn" data-filter="NDX" id="btn-filter-ndx" type="button">⚡ Nasdaq</button>
       </div>
       <span class="pill" id="live-state-pill">🛡️ Flat — Scanning Killzones</span>
     </div>
@@ -450,6 +495,36 @@
   </div>
 
   <script>
+    const ACCOUNTS = {
+      fp: {
+        id: 'fp',
+        sub: 'Glass Vault v2.1 • Verified Portfolio #01 — FundingPips (XAUUSD v11.19B & NDX100 v11.13A)',
+        file: './vault_data.json',
+        maxDD: 10.0,
+        targetPct: 8.0,
+        ddType: 'Static',
+        tier2Clear: 3.60,
+        soloGold: false,
+        goldTag: 'XAUUSD • v11.19B',
+        ndxTag: 'NDX100 • v11.13A',
+        trackTitle: '🎯 Phase 1 Progress Track'
+      },
+      bf: {
+        id: 'bf',
+        sub: 'Glass Vault v2.1 • Verified Portfolio #02 — BrightFunded 1-Step (Solo Gold v11.06 Pro C1–C4)',
+        file: './vault_bf.json',
+        maxDD: 6.0,
+        targetPct: 10.0,
+        ddType: 'Trailing',
+        tier2Clear: 2.50,
+        soloGold: true,
+        goldTag: 'XAUUSD • v11.06 Pro (C1–C4)',
+        ndxTag: 'US100 • Audit Only',
+        trackTitle: '🎯 1-Step Daily Progress Track'
+      }
+    };
+
+    let activeAccountId = 'fp';
     let allDeals = [];
     let activeFilter = 'ALL'; // ALL | GOLD | NDX
     let zoomMode = 'zoom';    // zoom | full
@@ -470,11 +545,44 @@
       "July","August","September","October","November","December"
     ];
 
+    function getAcc() { return ACCOUNTS[activeAccountId]; }
+
+    function applyAccountChrome() {
+      const acc = getAcc();
+      document.getElementById('brand-sub').textContent = acc.sub;
+      document.getElementById('gold-tag').textContent = acc.goldTag;
+      document.getElementById('ndx-tag').textContent = acc.ndxTag;
+      document.getElementById('scale-min').textContent = `-${acc.maxDD.toFixed(1)}% ${acc.ddType} Shield`;
+      document.getElementById('scale-max').textContent = `+${acc.targetPct.toFixed(1)}% Milestone`;
+      document.getElementById('btn-full').textContent = `Full (-${acc.maxDD}% / +${acc.targetPct}%)`;
+
+      const zeroPos = (acc.maxDD / (acc.maxDD + acc.targetPct)) * 100;
+      document.getElementById('milestone-zero').style.left = zeroPos.toFixed(2) + '%';
+
+      const ndxCard = document.getElementById('card-ndx');
+      const ndxBtn = document.getElementById('btn-filter-ndx');
+      const engGrid = document.getElementById('engine-grid');
+      if (acc.soloGold) {
+        ndxCard.style.display = 'none';
+        ndxBtn.style.display = 'none';
+        engGrid.classList.add('solo-mode');
+        if (activeFilter === 'NDX') activeFilter = 'ALL';
+      } else {
+        ndxCard.style.display = '';
+        ndxBtn.style.display = '';
+        engGrid.classList.remove('solo-mode');
+      }
+
+      document.querySelectorAll('#engine-filter .filter-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === activeFilter);
+      });
+    }
+
     function classifyDealEngine(deal) {
       const sym = String(deal.symbol || '').toUpperCase();
       const eng = String(deal.engine || '').toUpperCase();
       if (sym.includes('XAU') || sym.includes('GOLD') || eng.includes('GOLD')) return 'GOLD';
-      if (sym.includes('NDX') || sym.includes('NAS') || sym.includes('USTEC') || eng.includes('NASDAQ')) return 'NDX';
+      if (sym.includes('NDX') || sym.includes('NAS') || sym.includes('US100') || sym.includes('USTEC') || eng.includes('NASDAQ')) return 'NDX';
       return 'OTHER';
     }
 
@@ -551,6 +659,7 @@
         const kzEl = document.getElementById('killzone-status');
         const nextEl = document.getElementById('killzone-next');
         const isWeekend = (wd === 'Sat') || (wd === 'Fri' && mins >= 1020) || (wd === 'Sun' && mins < 1080);
+        const solo = getAcc().soloGold;
 
         if (isWeekend) {
           kzEl.textContent = '🌙 Market Closed';
@@ -565,11 +674,11 @@
           kzEl.style.color = 'var(--green)';
           nextEl.textContent = 'NY Pre-Market (07:00–09:15 NY)';
         } else if (mins >= 555 && mins < 660) {
-          kzEl.textContent = '⚡ Nasdaq C3 Active';
+          kzEl.textContent = solo ? '🥇 Gold C3 Active' : '⚡ Nasdaq C3 Active';
           kzEl.style.color = 'var(--blue)';
-          nextEl.textContent = 'NY Equities Open (09:15–11:00 NY)';
+          nextEl.textContent = 'NY Open (09:15–11:00 NY)';
         } else if (mins >= 660 && mins < 765) {
-          kzEl.textContent = '⚡ Nasdaq C4 Active';
+          kzEl.textContent = solo ? '🥇 Gold C4 Active' : '⚡ Nasdaq C4 Active';
           kzEl.style.color = 'var(--blue)';
           nextEl.textContent = 'NY Mid-Session (11:00–12:45 NY)';
         } else {
@@ -587,12 +696,17 @@
     function updateWatchdogBadge(isWeekend) {
       const badge = document.getElementById('sync-badge');
       const txt = document.getElementById('sync-badge-text');
-      if (!lastUpdatedIso) return;
+      badge.classList.remove('warn', 'offline');
+      if (!lastUpdatedIso) {
+        badge.classList.add('warn');
+        txt.textContent = 'AWAITING SYNC';
+        document.getElementById('last-updated-mini').textContent = 'Sync: Waiting...';
+        return;
+      }
       const ageMin = Math.max(0, Math.floor((Date.now() - new Date(lastUpdatedIso).getTime()) / 60000));
       const ageStr = ageMin < 60 ? `${ageMin}m ago` : `${Math.floor(ageMin / 60)}h ${ageMin % 60}m ago`;
       document.getElementById('last-updated-mini').textContent = `Sync: ${ageStr}`;
 
-      badge.classList.remove('warn', 'offline');
       if (ageMin <= 20) {
         txt.textContent = `LIVE • ${ageMin}m ago`;
       } else if (isWeekend) {
@@ -636,11 +750,17 @@
         pnlEl.textContent = `${t.pct >= 0 ? '+' : ''}${t.pct.toFixed(2)}%`;
         pnlEl.style.color = t.pct >= 0 ? 'var(--green)' : 'var(--red)';
         metaEl.textContent = `${t.r >= 0 ? '+' : ''}${t.r.toFixed(2)}R • ${t.count} trade${t.count === 1 ? '' : 's'}`;
+      } else {
+        lblEl.textContent = 'Latest Session';
+        pnlEl.textContent = '0.00%';
+        pnlEl.style.color = 'var(--muted)';
+        metaEl.textContent = 'No closed trades yet';
       }
 
       const streakEl = document.getElementById('streak-val');
       if (dates.length === 0) {
         streakEl.textContent = '--';
+        streakEl.style.color = 'var(--muted)';
         return;
       }
       const lastDay = dailyTotals[dates[dates.length - 1]];
@@ -696,6 +816,7 @@
       ctx.clearRect(0, 0, w, h);
       dctx.clearRect(0, 0, w, dh);
 
+      const acc = getAcc();
       const pts = curvePoints.length ? curvePoints : [{ idx: 0, label: 'Start', pct: 0, dd: 0, deal: null }];
       const vals = pts.map(p => p.pct);
       const rawMin = Math.min(...vals, 0);
@@ -703,8 +824,8 @@
 
       let minV, maxV;
       if (zoomMode === 'full') {
-        minV = Math.min(-10.0, Math.floor(rawMin - 1));
-        maxV = Math.max(8.5, Math.ceil(rawMax + 1));
+        minV = Math.min(-acc.maxDD, Math.floor(rawMin - 1));
+        maxV = Math.max(acc.targetPct + 0.5, Math.ceil(rawMax + 1));
       } else {
         const span = Math.max(1.2, rawMax - rawMin);
         const pad = Math.max(0.5, span * 0.22);
@@ -715,18 +836,17 @@
       const getX = (i) => (pts.length <= 1 ? padL : padL + (i / (pts.length - 1)) * (w - padL - padR));
       const getY = (v) => padT + (1 - (v - minV) / (maxV - minV)) * (h - padT - padB);
 
-      // Horizontal Grid & High-Contrast Labels
       ctx.font = '600 10.5px -apple-system, sans-serif';
       ctx.textBaseline = 'middle';
 
       const gridLines = [];
       if (zoomMode === 'full') {
         gridLines.push(
-          { val: 8.0, text: '+8.0%', badge: '+8.0% Milestone', col: '#34d399', dash: [4, 4] },
-          { val: 4.0, text: '+4.0%', col: 'rgba(148,163,184,0.12)', dash: [] },
+          { val: acc.targetPct, text: `+${acc.targetPct.toFixed(1)}%`, badge: `+${acc.targetPct.toFixed(1)}% Milestone`, col: '#34d399', dash: [4, 4] },
+          { val: acc.targetPct / 2, text: `+${(acc.targetPct / 2).toFixed(1)}%`, col: 'rgba(148,163,184,0.12)', dash: [] },
           { val: 0.0, text: '0.0%', col: 'rgba(148,163,184,0.45)', dash: [3, 3], isZero: true },
-          { val: -5.0, text: '-5.0%', col: 'rgba(148,163,184,0.12)', dash: [] },
-          { val: -10.0, text: '-10.0%', badge: '-10.0% Max Shield', col: '#fb7185', dash: [4, 4] }
+          { val: -acc.maxDD / 2, text: `-${(acc.maxDD / 2).toFixed(1)}%`, col: 'rgba(148,163,184,0.12)', dash: [] },
+          { val: -acc.maxDD, text: `-${acc.maxDD.toFixed(1)}%`, badge: `-${acc.maxDD.toFixed(1)}% ${acc.ddType}`, col: '#fb7185', dash: [4, 4] }
         );
       } else {
         const steps = 4;
@@ -760,7 +880,6 @@
       });
       ctx.setLineDash([]);
 
-      // Equity Area Fill & Smooth Line
       const lastPt = pts[pts.length - 1];
       const lineCol = lastPt.pct >= 0 ? '#34d399' : '#38bdf8';
       const zeroY = Math.min(h - padB, Math.max(padT, getY(0)));
@@ -789,7 +908,6 @@
       ctx.lineCap = 'round';
       ctx.stroke();
 
-      // Single Glowing Marker on Latest Trade
       const lx = getX(pts.length - 1);
       const ly = getY(lastPt.pct);
       ctx.beginPath();
@@ -804,7 +922,6 @@
       ctx.lineWidth = 1.4;
       ctx.stroke();
 
-      // X-Axis Trade Count Labels
       ctx.fillStyle = '#64748b';
       ctx.font = '600 9.5px -apple-system, sans-serif';
       ctx.textAlign = 'center';
@@ -813,7 +930,6 @@
         ctx.fillText(pts[ti].label, getX(ti), h - 8);
       });
 
-      // Underwater Drawdown Sub-Chart
       const ddMin = Math.min(-2.0, Math.floor(Math.min(...pts.map(p => p.dd), -1) - 0.5));
       const dPadT = 10, dPadB = 10;
       const getDY = (v) => dPadT + (1 - (v - ddMin) / (0 - ddMin)) * (dh - dPadT - dPadB);
@@ -854,7 +970,6 @@
       dctx.lineWidth = 1.4;
       dctx.stroke();
 
-      // Interactive Crosshair on Hover/Touch
       if (hoverIdx >= 0 && hoverIdx < pts.length) {
         const hp = pts[hoverIdx];
         const hx = getX(hoverIdx);
@@ -1020,7 +1135,7 @@
       }
     }
 
-    function renderDealsPage() {
+    function renderDealsPage(emptyText) {
       const tbody = document.getElementById('deals-tbody');
       const mobileBox = document.getElementById('deals-mobile');
       const countEl = document.getElementById('history-count');
@@ -1032,12 +1147,13 @@
       const deals = getFilteredDeals();
       const total = deals.length;
       if (total === 0) {
+        const msg = emptyText || 'No closed trades recorded yet for this portfolio.';
         countEl.textContent = 'Showing 0 of 0';
         pageLabel.textContent = 'Page 1 / 1';
         prevBtn.disabled = true;
         nextBtn.disabled = true;
-        tbody.innerHTML = '<tr><td colspan="6" class="empty">No closed trades recorded for this filter.</td></tr>';
-        mobileBox.innerHTML = '<div class="empty">No closed trades recorded for this filter.</div>';
+        tbody.innerHTML = `<tr><td colspan="6" class="empty">${msg}</td></tr>`;
+        mobileBox.innerHTML = `<div class="empty">${msg}</div>`;
         return;
       }
 
@@ -1095,21 +1211,94 @@
       }).join('');
     }
 
-    function refreshFilteredViews() {
+    function refreshFilteredViews(emptyText) {
       const labelMap = { ALL: '📈 Verified Equity Curve (% Return)', GOLD: '🥇 Gold M1 Equity Curve (% Return)', NDX: '⚡ Nasdaq M1 Equity Curve (% Return)' };
       document.getElementById('chart-title').textContent = labelMap[activeFilter];
       renderEngineCards();
       buildCurvePoints();
-      renderDealsPage();
+      renderDealsPage(emptyText);
       renderCalendar();
       drawCharts();
     }
 
+    function renderVaultData(d, emptyText) {
+      const acc = getAcc();
+      const retVal = Number(d.net_return_pct || 0);
+      const retEl = document.getElementById('val-return');
+      retEl.textContent = (retVal >= 0 ? '+' : '') + retVal.toFixed(2) + '%';
+      retEl.style.color = retVal >= 0 ? 'var(--green)' : 'var(--red)';
+
+      const totR = Number(d.total_r || 0);
+      document.getElementById('val-total-r').textContent = 'Cumulative: ' + (totR >= 0 ? '+' : '') + totR.toFixed(2) + 'R';
+
+      const ddVal = Number(d.current_dd_pct || 0);
+      const maxDdVal = Number(d.max_dd_pct || 0);
+      document.getElementById('val-dd').textContent = (ddVal > 0 ? '-' : '') + ddVal.toFixed(2) + '%';
+      document.getElementById('val-maxdd').textContent = `Max DD: -${maxDdVal.toFixed(2)}% / ${acc.maxDD.toFixed(1)}% ${acc.ddType}`;
+
+      const wrVal = Number(d.win_rate_pct || 0);
+      const nTrades = Number(d.total_trades || 0);
+      document.getElementById('val-winrate').textContent = nTrades > 0 ? `${wrVal.toFixed(1)}% (${nTrades})` : '--% (0)';
+      document.getElementById('val-pf').textContent = 'Profit Factor: ' + (nTrades > 0 && d.profit_factor !== null && d.profit_factor !== undefined ? Number(d.profit_factor).toFixed(2) : '--');
+
+      const damperState = d.damper_state || 'NORMAL';
+      const damperEl = document.getElementById('val-damper');
+      const hintEl = document.getElementById('val-damper-hint');
+      damperEl.textContent = damperState;
+      if (damperState.includes('TIER-3') || damperState.includes('TIER-4')) {
+        damperEl.style.color = 'var(--red)';
+        hintEl.textContent = 'Heavy Capital Protection Active';
+      } else if (damperState.includes('TIER-2')) {
+        damperEl.style.color = 'var(--amber)';
+        hintEl.textContent = `Clears below -${acc.tier2Clear.toFixed(2)}% DD (${Math.max(0, ddVal - acc.tier2Clear).toFixed(2)}% left)`;
+      } else if (damperState.includes('TIER-1')) {
+        damperEl.style.color = 'var(--amber)';
+        hintEl.textContent = 'Moderate Lot Scaling Active';
+      } else {
+        damperEl.style.color = 'var(--green)';
+        hintEl.textContent = 'Full Risk Allocation (Tier-0)';
+      }
+
+      const span = acc.maxDD + acc.targetPct;
+      const clampedRet = Math.max(-acc.maxDD, Math.min(acc.targetPct, retVal));
+      const markerPct = ((clampedRet + acc.maxDD) / span) * 100;
+      document.getElementById('milestone-marker').style.left = markerPct.toFixed(2) + '%';
+      const toTarget = Math.max(0, acc.targetPct - retVal);
+      document.getElementById('milestone-title').innerHTML = `${acc.trackTitle} <span style="color:var(--muted); font-weight:600;">• ${toTarget.toFixed(2)}% to +${acc.targetPct.toFixed(1)}%</span>`;
+      document.getElementById('shield-remaining').textContent = `Max Loss Buffer: ${Math.max(0, acc.maxDD - ddVal).toFixed(2)}% left`;
+
+      const statePill = document.getElementById('live-state-pill');
+      statePill.textContent = d.has_open_position ? '⚡ Engine Active (Position Masked)' : '🛡️ Flat — Scanning Killzones';
+
+      if (d.telegram_channel_url) {
+        const link = document.getElementById('tg-channel-link');
+        link.href = d.telegram_channel_url;
+        link.style.display = 'inline-flex';
+      }
+
+      allDeals = Array.isArray(d.deals) ? d.deals : [];
+      renderDailySummaryAndStreak();
+      updateNyClockAndSession();
+      refreshFilteredViews(emptyText);
+    }
+
     async function syncVault() {
+      const targetAccId = activeAccountId;
+      const acc = getAcc();
       try {
-        const res = await fetch('./vault_data.json?t=' + Date.now());
-        if (!res.ok) return;
+        const res = await fetch(acc.file + '?t=' + Date.now());
+        if (targetAccId !== activeAccountId) return;
+        if (!res.ok) {
+          lastUpdatedIso = null;
+          renderVaultData({
+            net_return_pct: 0, total_r: 0, current_dd_pct: 0, max_dd_pct: 0,
+            win_rate_pct: 0, profit_factor: 0, total_trades: 0,
+            damper_state: 'NORMAL', has_open_position: false, deals: []
+          }, 'Waiting for first live bridge sync from MT5...');
+          return;
+        }
         const d = await res.json();
+        if (targetAccId !== activeAccountId) return;
 
         if (d.updated_at) {
           lastUpdatedIso = d.updated_at;
@@ -1121,68 +1310,25 @@
             calInitialized = true;
           }
         }
-
-        const retVal = Number(d.net_return_pct || 0);
-        const retEl = document.getElementById('val-return');
-        retEl.textContent = (retVal >= 0 ? '+' : '') + retVal.toFixed(2) + '%';
-        retEl.style.color = retVal >= 0 ? 'var(--green)' : 'var(--red)';
-
-        const totR = Number(d.total_r || 0);
-        document.getElementById('val-total-r').textContent = 'Cumulative: ' + (totR >= 0 ? '+' : '') + totR.toFixed(2) + 'R';
-
-        const ddVal = Number(d.current_dd_pct || 0);
-        const maxDdVal = Number(d.max_dd_pct || 0);
-        document.getElementById('val-dd').textContent = (ddVal > 0 ? '-' : '') + ddVal.toFixed(2) + '%';
-        document.getElementById('val-maxdd').textContent = 'Max DD: -' + maxDdVal.toFixed(2) + '% / 10.0% Limit';
-
-        const wrVal = Number(d.win_rate_pct || 0);
-        const nTrades = Number(d.total_trades || 0);
-        document.getElementById('val-winrate').textContent = nTrades > 0 ? `${wrVal.toFixed(1)}% (${nTrades})` : '--% (0)';
-        document.getElementById('val-pf').textContent = 'Profit Factor: ' + (d.profit_factor !== null && d.profit_factor !== undefined ? Number(d.profit_factor).toFixed(2) : '--');
-
-        const damperState = d.damper_state || 'NORMAL';
-        const damperEl = document.getElementById('val-damper');
-        const hintEl = document.getElementById('val-damper-hint');
-        damperEl.textContent = damperState;
-        if (damperState.includes('TIER-3') || damperState.includes('TIER-4')) {
-          damperEl.style.color = 'var(--red)';
-          hintEl.textContent = 'Heavy Capital Protection Active';
-        } else if (damperState.includes('TIER-2')) {
-          damperEl.style.color = 'var(--amber)';
-          hintEl.textContent = `Clears below -3.60% DD (${Math.max(0, ddVal - 3.6).toFixed(2)}% left)`;
-        } else if (damperState.includes('TIER-1')) {
-          damperEl.style.color = 'var(--amber)';
-          hintEl.textContent = 'Moderate Lot Scaling Active';
-        } else {
-          damperEl.style.color = 'var(--green)';
-          hintEl.textContent = 'Full Risk Allocation (Tier-0)';
-        }
-
-        const clampedRet = Math.max(-10, Math.min(8, retVal));
-        const markerPct = ((clampedRet + 10) / 18) * 100;
-        document.getElementById('milestone-marker').style.left = markerPct.toFixed(2) + '%';
-        const toTarget = Math.max(0, 8.0 - retVal);
-        document.getElementById('milestone-gap').textContent = `• ${toTarget.toFixed(2)}% to +8.0%`;
-        document.getElementById('shield-remaining').textContent = `Max Loss Buffer: ${Math.max(0, 10 - ddVal).toFixed(2)}% left`;
-
-        const statePill = document.getElementById('live-state-pill');
-        statePill.textContent = d.has_open_position ? '⚡ Engine Active (Position Masked)' : '🛡️ Flat — Scanning Killzones';
-
-        if (d.telegram_channel_url) {
-          const link = document.getElementById('tg-channel-link');
-          link.href = d.telegram_channel_url;
-          link.style.display = 'inline-flex';
-        }
-
-        allDeals = Array.isArray(d.deals) ? d.deals : [];
-        renderDailySummaryAndStreak();
-        updateNyClockAndSession();
-        refreshFilteredViews();
+        renderVaultData(d);
       } catch (e) {}
     }
 
     window.addEventListener('resize', drawCharts);
     window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('#account-switcher .acc-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const nextAcc = btn.dataset.acc;
+          if (nextAcc === activeAccountId) return;
+          activeAccountId = nextAcc;
+          document.querySelectorAll('#account-switcher .acc-btn').forEach(b => b.classList.toggle('active', b.dataset.acc === activeAccountId));
+          dealsPage = 1;
+          clearChartPointer();
+          applyAccountChrome();
+          syncVault();
+        });
+      });
+
       document.querySelectorAll('#engine-filter .filter-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('#engine-filter .filter-btn').forEach(b => b.classList.remove('active'));
@@ -1232,6 +1378,7 @@
         if (dealsPage < totalPages) { dealsPage += 1; renderDealsPage(); }
       });
 
+      applyAccountChrome();
       updateNyClockAndSession();
       setInterval(updateNyClockAndSession, 1000);
       syncVault();
