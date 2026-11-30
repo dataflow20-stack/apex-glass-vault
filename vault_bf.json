@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:36:44.506698+00:00",
+  "updated_at": "2026-11-30T13:37:59.713859+00:00",
   "net_return_pct": -0.41,
   "total_r": -0.63,
   "current_dd_pct": 0.41,
@@ -12,8 +12,8 @@
   "telegram_channel_url": "https://t.me/ApexQuantVault",
   "deals": [
     {
-      "date": "2026-12-01",
-      "time": "12-01 00:23",
+      "date": "2026-11-30",
+      "time": "11-30 12:23",
       "engine": "\ud83e\udd47 Gold M1 Pro",
       "symbol": "XAU/USD",
       "type": "BUY",
