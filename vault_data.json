@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T14:40:38.196904+00:00",
-  "net_return_pct": -0.09,
-  "total_r": -0.09,
-  "current_dd_pct": 3.45,
+  "updated_at": "2026-12-01T14:45:39.793465+00:00",
+  "net_return_pct": -0.93,
+  "total_r": -0.93,
+  "current_dd_pct": 4.29,
   "max_dd_pct": 5.55,
-  "win_rate_pct": 44.9,
-  "profit_factor": 0.99,
-  "total_trades": 49,
-  "damper_state": "TIER-1 SHIELD",
+  "win_rate_pct": 44.0,
+  "profit_factor": 0.93,
+  "total_trades": 50,
+  "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
   "deals": [
@@ -451,6 +451,15 @@
       "type": "SELL",
       "pct": 0.4,
       "r_mult": 0.4
+    },
+    {
+      "date": "2026-12-01",
+      "time": "12-01 14:45",
+      "engine": "\u26a1 Nasdaq M1",
+      "symbol": "NDX100",
+      "type": "SELL",
+      "pct": -0.84,
+      "r_mult": -0.84
     }
   ]
 }
