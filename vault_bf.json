@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:24:13.500338+00:00",
+  "updated_at": "2026-12-01T08:39:17.687886+00:00",
   "net_return_pct": -0.48,
   "total_r": -0.74,
   "current_dd_pct": 0.48,
@@ -8,7 +8,7 @@
   "profit_factor": 0.43,
   "total_trades": 3,
   "damper_state": "NORMAL",
-  "has_open_position": false,
+  "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
   "deals": [
     {
