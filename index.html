@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -301,6 +301,13 @@
         </span>
         <span class="acc-tag">1-Step $1K</span>
       </button>
+      <button class="acc-btn" data-acc="ftmo" type="button">
+        <span>
+          <span class="acc-title">🛡️ Portfolio #03 &bull; FTMO v2.0</span>
+          <span class="acc-meta">3-Sleeve Indices (S2A + S2C + S3 ORB) &bull; 10% Static</span>
+        </span>
+        <span class="acc-tag">Trial $10K</span>
+      </button>
     </div>
 
     <!-- At-a-Glance Mirror Strip -->
@@ -372,7 +379,7 @@
     <div class="engine-grid" id="engine-grid">
       <div class="engine-card" id="card-gold">
         <div class="engine-head">
-          <span class="engine-name">🥇 Gold Scalper M1</span>
+          <span class="engine-name" id="gold-name">🥇 Gold Scalper M1</span>
           <span class="engine-tag" id="gold-tag">XAUUSD &bull; v11.19B</span>
         </div>
         <div class="engine-stats">
@@ -384,7 +391,7 @@
       </div>
       <div class="engine-card" id="card-ndx">
         <div class="engine-head">
-          <span class="engine-name">⚡ Nasdaq Scalper M1</span>
+          <span class="engine-name" id="ndx-name">⚡ Nasdaq Scalper M1</span>
           <span class="engine-tag" id="ndx-tag">NDX100 &bull; v11.13A</span>
         </div>
         <div class="engine-stats">
@@ -394,14 +401,27 @@
           <div><div class="es-lbl">PF / N</div><div class="es-val" id="ndx-pf">--</div></div>
         </div>
       </div>
+      <div class="engine-card" id="card-s3" style="display:none;">
+        <div class="engine-head">
+          <span class="engine-name" id="s3-name">🎯 S3 ORB US100</span>
+          <span class="engine-tag" id="s3-tag">US100.cash &bull; v2.0</span>
+        </div>
+        <div class="engine-stats">
+          <div><div class="es-lbl">Return</div><div class="es-val" id="s3-pct">0.00%</div></div>
+          <div><div class="es-lbl">R-Mult</div><div class="es-val" id="s3-r">0.00R</div></div>
+          <div><div class="es-lbl">Win Rate</div><div class="es-val" id="s3-wr">--%</div></div>
+          <div><div class="es-lbl">PF / N</div><div class="es-val" id="s3-pf">--</div></div>
+        </div>
+      </div>
     </div>
 
     <!-- Fast Engine Filter + Live State -->
     <div class="controls-bar">
       <div class="filter-group" id="engine-filter">
         <button class="filter-btn active" data-filter="ALL" type="button">All Portfolio</button>
-        <button class="filter-btn" data-filter="GOLD" type="button">🥇 Gold</button>
+        <button class="filter-btn" data-filter="GOLD" id="btn-filter-gold" type="button">🥇 Gold</button>
         <button class="filter-btn" data-filter="NDX" id="btn-filter-ndx" type="button">⚡ Nasdaq</button>
+        <button class="filter-btn" data-filter="S3" id="btn-filter-s3" type="button" style="display:none;">🎯 S3 ORB</button>
       </div>
       <span class="pill" id="live-state-pill">🛡️ Flat — Scanning Killzones</span>
     </div>
@@ -521,6 +541,20 @@
         goldTag: 'XAUUSD • v11.06 Pro (C1–C4)',
         ndxTag: 'US100 • Audit Only',
         trackTitle: '🎯 1-Step Daily Progress Track'
+      },
+      ftmo: {
+        id: 'ftmo',
+        sub: 'Glass Vault v2.2 • Verified Portfolio #03 — FTMO v2.0 (S2A US100 + S2C GER40 + S3 ORB US100)',
+        file: './vault_ftmo_v2.json',
+        maxDD: 10.0,
+        targetPct: 10.0,
+        ddType: 'Static',
+        tier2Clear: 5.00,
+        soloGold: false,
+        isV2Indices: true,
+        goldTag: 'US100.cash • H1->M5 FVG',
+        ndxTag: 'GER40.cash • H1->M5 FVG',
+        trackTitle: '🎯 FTMO v2.0 Challenge Track'
       }
     };
 
@@ -560,17 +594,39 @@
       document.getElementById('milestone-zero').style.left = zeroPos.toFixed(2) + '%';
 
       const ndxCard = document.getElementById('card-ndx');
+      const s3Card = document.getElementById('card-s3');
+      const goldBtn = document.getElementById('btn-filter-gold');
       const ndxBtn = document.getElementById('btn-filter-ndx');
+      const s3Btn = document.getElementById('btn-filter-s3');
       const engGrid = document.getElementById('engine-grid');
-      if (acc.soloGold) {
-        ndxCard.style.display = 'none';
-        ndxBtn.style.display = 'none';
-        engGrid.classList.add('solo-mode');
-        if (activeFilter === 'NDX') activeFilter = 'ALL';
-      } else {
+      if (acc.isV2Indices) {
+        document.getElementById('gold-name').textContent = '⚡ S2A US100';
+        document.getElementById('ndx-name').textContent = '🇪🇺 S2C GER40';
+        goldBtn.textContent = '⚡ S2A';
+        ndxBtn.textContent = '🇪🇺 S2C';
         ndxCard.style.display = '';
         ndxBtn.style.display = '';
+        s3Card.style.display = '';
+        s3Btn.style.display = '';
         engGrid.classList.remove('solo-mode');
+      } else {
+        document.getElementById('gold-name').textContent = '🥇 Gold Scalper M1';
+        document.getElementById('ndx-name').textContent = '⚡ Nasdaq Scalper M1';
+        goldBtn.textContent = '🥇 Gold';
+        ndxBtn.textContent = '⚡ Nasdaq';
+        s3Card.style.display = 'none';
+        s3Btn.style.display = 'none';
+        if (activeFilter === 'S3') activeFilter = 'ALL';
+        if (acc.soloGold) {
+          ndxCard.style.display = 'none';
+          ndxBtn.style.display = 'none';
+          engGrid.classList.add('solo-mode');
+          if (activeFilter === 'NDX') activeFilter = 'ALL';
+        } else {
+          ndxCard.style.display = '';
+          ndxBtn.style.display = '';
+          engGrid.classList.remove('solo-mode');
+        }
       }
 
       document.querySelectorAll('#engine-filter .filter-btn').forEach(b => {
@@ -581,6 +637,12 @@
     function classifyDealEngine(deal) {
       const sym = String(deal.symbol || '').toUpperCase();
       const eng = String(deal.engine || '').toUpperCase();
+      if (getAcc().isV2Indices) {
+        if (eng.includes('S3') || eng.includes('ORB')) return 'S3';
+        if (eng.includes('S2C') || sym.includes('GER40') || sym.includes('DE40') || sym.includes('DAX')) return 'NDX';
+        if (eng.includes('S2A') || sym.includes('US100') || sym.includes('NAS')) return 'GOLD';
+        return 'OTHER';
+      }
       if (sym.includes('XAU') || sym.includes('GOLD') || eng.includes('GOLD')) return 'GOLD';
       if (sym.includes('NDX') || sym.includes('NAS') || sym.includes('US100') || sym.includes('USTEC') || eng.includes('NASDAQ')) return 'NDX';
       return 'OTHER';
@@ -633,11 +695,14 @@
         pfEl.textContent = `${pfTxt} (${st.n})`;
       }
 
+      const s3Stats = computeEngineStats(allDeals.filter(d => classifyDealEngine(d) === 'S3'));
       fillCard('gold', goldStats);
       fillCard('ndx', ndxStats);
+      if (document.getElementById('s3-pct')) fillCard('s3', s3Stats);
 
       document.getElementById('card-gold').classList.toggle('active-filter', activeFilter === 'GOLD');
       document.getElementById('card-ndx').classList.toggle('active-filter', activeFilter === 'NDX');
+      if (document.getElementById('card-s3')) document.getElementById('card-s3').classList.toggle('active-filter', activeFilter === 'S3');
     }
 
     function updateNyClockAndSession() {
@@ -1212,7 +1277,9 @@
     }
 
     function refreshFilteredViews(emptyText) {
-      const labelMap = { ALL: '📈 Verified Equity Curve (% Return)', GOLD: '🥇 Gold M1 Equity Curve (% Return)', NDX: '⚡ Nasdaq M1 Equity Curve (% Return)' };
+      const labelMap = getAcc().isV2Indices
+        ? { ALL: '📈 Verified 3-Sleeve Equity Curve (% Return)', GOLD: '⚡ S2A US100 Equity Curve (% Return)', NDX: '🇪🇺 S2C GER40 Equity Curve (% Return)', S3: '🎯 S3 ORB US100 Equity Curve (% Return)' }
+        : { ALL: '📈 Verified Equity Curve (% Return)', GOLD: '🥇 Gold M1 Equity Curve (% Return)', NDX: '⚡ Nasdaq M1 Equity Curve (% Return)' };
       document.getElementById('chart-title').textContent = labelMap[activeFilter];
       renderEngineCards();
       buildCurvePoints();
