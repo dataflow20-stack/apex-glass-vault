@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -271,6 +271,212 @@
       padding: 7px 13px; border-radius: 8px; font-weight: 700; font-size: 11.5px;
     }
     .tg-btn:hover { background: rgba(56, 189, 248, 0.22); }
+  
+    /* Economic News Radar Panel */
+    .news-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .news-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .news-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .news-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .news-scope-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--blue);
+    }
+    .news-toggle-group {
+      display: inline-flex;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .news-toggle-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .news-toggle-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--text);
+    }
+    .news-hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 11px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      margin-bottom: 10px;
+    }
+    .news-hero.state-lock {
+      border-color: rgba(239, 68, 68, 0.65);
+      background: rgba(127, 29, 29, 0.25);
+    }
+    .news-hero.state-warn {
+      border-color: rgba(245, 158, 11, 0.55);
+      background: rgba(120, 53, 15, 0.22);
+    }
+    .news-hero-left {
+      flex: 1 1 280px;
+      min-width: 240px;
+    }
+    .news-hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .news-guard-pill {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+    }
+    .news-guard-pill.clear { background: rgba(16, 185, 129, 0.16); color: var(--green); border: 1px solid rgba(16, 185, 129, 0.4); }
+    .news-guard-pill.warn  { background: rgba(245, 158, 11, 0.18); color: var(--amber); border: 1px solid rgba(245, 158, 11, 0.45); }
+    .news-guard-pill.lock  { background: rgba(239, 68, 68, 0.22); color: var(--red); border: 1px solid rgba(239, 68, 68, 0.55); }
+    .news-hero-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .news-hero-desc {
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cbd5e1;
+      margin-top: 4px;
+    }
+    .news-hero-right {
+      text-align: right;
+      min-width: 150px;
+    }
+    .news-countdown-lbl {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .news-countdown-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--blue);
+      line-height: 1.2;
+      margin: 2px 0;
+    }
+    .news-hero.state-lock .news-countdown-val { color: var(--red); }
+    .news-hero.state-warn .news-countdown-val { color: var(--amber); }
+    .news-countdown-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .news-item {
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 10px;
+      padding: 9px 12px;
+    }
+    .news-item.imp-high {
+      border-left: 3px solid var(--red);
+    }
+    .news-item.imp-med {
+      border-left: 3px solid var(--amber);
+    }
+    .news-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .news-item-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .news-imp-tag {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1.5px 6px;
+      border-radius: 4px;
+    }
+    .news-imp-tag.high { background: rgba(239, 68, 68, 0.2); color: #fca5a5; }
+    .news-imp-tag.med  { background: rgba(245, 158, 11, 0.2); color: #fcd34d; }
+    .news-meta-right {
+      font-size: 11px;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .news-item-desc {
+      font-size: 11.8px;
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+    .news-item-impact {
+      font-size: 11.3px;
+      line-height: 1.45;
+      color: #93c5fd;
+      margin-top: 3px;
+    }
+    .news-empty {
+      text-align: center;
+      padding: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
   </style>
 </head>
 <body>
@@ -415,6 +621,47 @@
       </div>
     </div>
 
+    <!-- Economic News Radar Panel (Live Countdown + Macro Explanation & Engine Impact) -->
+    <div class="news-box" id="news-radar-box">
+      <div class="news-header">
+        <div class="news-title-wrap">
+          <span class="news-title">📰 Economic News Radar &bull; News Guard</span>
+          <span class="news-scope-pill" id="news-scope-pill">🇺🇸 USD (US100/XAU) + 🇪🇺 EUR (GER40)</span>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+          <div class="news-toggle-group" id="news-ccy-toggle">
+            <button class="news-toggle-btn active" data-ccy="BOTH" type="button">USD + EUR</button>
+            <button class="news-toggle-btn" data-ccy="USD" type="button">🇺🇸 USD</button>
+            <button class="news-toggle-btn" data-ccy="EUR" type="button">🇪🇺 EUR</button>
+          </div>
+          <div class="news-toggle-group" id="news-impact-toggle">
+            <button class="news-toggle-btn active" data-imp="HIGH" type="button">🔴 High Impact</button>
+            <button class="news-toggle-btn" data-imp="ALL" type="button">🟡 High + Med</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="news-hero" id="news-hero">
+        <div class="news-hero-left">
+          <div class="news-hero-kicker">
+            <span class="news-guard-pill clear" id="news-guard-pill">🟢 CLEAR — Entries Allowed</span>
+            <span style="color:var(--muted);" id="news-next-meta">Awaiting calendar sync...</span>
+          </div>
+          <div class="news-hero-title" id="news-next-title">Loading Economic Calendar...</div>
+          <div class="news-hero-desc" id="news-next-explain"></div>
+        </div>
+        <div class="news-hero-right">
+          <div class="news-countdown-lbl">Next High-Impact Event</div>
+          <div class="news-countdown-val" id="news-countdown">--:--:--</div>
+          <div class="news-countdown-sub" id="news-next-time">NY --:-- • Local --:--</div>
+        </div>
+      </div>
+
+      <div class="news-list" id="news-list">
+        <div class="news-empty">Awaiting live economic calendar feed from local bridge (apex_live_bridge.py v12.4)...</div>
+      </div>
+    </div>
+
     <!-- Fast Engine Filter + Live State -->
     <div class="controls-bar">
       <div class="filter-group" id="engine-filter">
@@ -544,7 +791,7 @@
       },
       ftmo: {
         id: 'ftmo',
-        sub: 'Glass Vault v2.2 • Verified Portfolio #03 — FTMO v2.0 (S2A US100 + S2C GER40 + S3 ORB US100)',
+        sub: 'Glass Vault v2.3 • Verified Portfolio #03 — FTMO v2.0 (S2A US100 + S2C GER40 + S3 ORB US100)',
         file: './vault_ftmo_v2.json',
         maxDD: 10.0,
         targetPct: 10.0,
@@ -723,38 +970,74 @@
 
         const kzEl = document.getElementById('killzone-status');
         const nextEl = document.getElementById('killzone-next');
-        const isWeekend = (wd === 'Sat') || (wd === 'Fri' && mins >= 1020) || (wd === 'Sun' && mins < 1080);
+        const isFtmo = (activeAccountId === 'ftmo');
+        const isWeekend = isFtmo
+          ? ((wd === 'Sat') || (wd === 'Fri' && mins >= 930) || (wd === 'Sun' && mins < 1080))
+          : ((wd === 'Sat') || (wd === 'Fri' && mins >= 1020) || (wd === 'Sun' && mins < 1080));
         const solo = getAcc().soloGold;
 
-        if (isWeekend) {
-          kzEl.textContent = '🌙 Market Closed';
-          kzEl.style.color = 'var(--muted)';
-          nextEl.textContent = 'Weekend — Reopens Sun 18:00 NY';
-        } else if (mins >= 120 && mins < 300) {
-          kzEl.textContent = '🥇 Gold C1 Active';
-          kzEl.style.color = 'var(--green)';
-          nextEl.textContent = 'London Open (02:00–05:00 NY)';
-        } else if ((mins >= 420 && mins < 500) || (mins >= 520 && mins < 555)) {
-          kzEl.textContent = '🥇 Gold C2 Active';
-          kzEl.style.color = 'var(--green)';
-          nextEl.textContent = 'NY Pre-Market (07:00–09:15 NY)';
-        } else if (mins >= 555 && mins < 660) {
-          kzEl.textContent = solo ? '🥇 Gold C3 Active' : '⚡ Nasdaq C3 Active';
-          kzEl.style.color = 'var(--blue)';
-          nextEl.textContent = 'NY Open (09:15–11:00 NY)';
-        } else if (mins >= 660 && mins < 765) {
-          kzEl.textContent = solo ? '🥇 Gold C4 Active' : '⚡ Nasdaq C4 Active';
-          kzEl.style.color = 'var(--blue)';
-          nextEl.textContent = 'NY Mid-Session (11:00–12:45 NY)';
+        if (isFtmo) {
+          if (isWeekend) {
+            kzEl.textContent = '🔒 Weekend Lock';
+            kzEl.style.color = 'var(--muted)';
+            nextEl.textContent = 'Fri 15:30 NY Lock • Next: Mon 02:00 NY';
+          } else if (mins >= 120 && mins < 570) {
+            kzEl.textContent = '⚡ S2A + 🇪🇺 S2C Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'London + NY Pre • S3 ORB at 09:30 NY';
+          } else if (mins >= 570 && mins < 585) {
+            kzEl.textContent = '🎯 S3 ORB Mapping (15m)';
+            kzEl.style.color = 'var(--blue)';
+            nextEl.textContent = 'S2A & S2C Active • S3 Breakout 09:45 NY';
+          } else if (mins >= 585 && mins < 720) {
+            kzEl.textContent = '🔥 All 3 Sleeves Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'S2A + S2C + S3 • S2C Stops 12:00 NY';
+          } else if (mins >= 720 && mins < 930) {
+            kzEl.textContent = '⚡ S2A + 🎯 S3 (NY PM)';
+            kzEl.style.color = 'var(--blue)';
+            nextEl.textContent = 'S2C Off (NYPM=false) • EOD 15:30 NY';
+          } else if (mins >= 930 && mins < 1080) {
+            kzEl.textContent = '🛡️ EOD Closed / Reset Wait';
+            kzEl.style.color = 'var(--amber)';
+            nextEl.textContent = 'FTMO Reset ~18:00 NY (00:00 CE(S)T)';
+          } else {
+            kzEl.textContent = '🌙 Asian Quiet (No Entries)';
+            kzEl.style.color = 'var(--muted)';
+            nextEl.textContent = 'Next: S2A + S2C Open at 02:00 NY';
+          }
         } else {
-          kzEl.textContent = '🛡️ Standby / Off-KZ';
-          kzEl.style.color = 'var(--amber)';
-          if (mins < 120) nextEl.textContent = 'Next: Gold C1 at 02:00 NY';
-          else if (mins < 420) nextEl.textContent = 'Next: Gold C2 at 07:00 NY';
-          else nextEl.textContent = 'Next: Gold C1 tomorrow 02:00 NY';
+          if (isWeekend) {
+            kzEl.textContent = '🌙 Market Closed';
+            kzEl.style.color = 'var(--muted)';
+            nextEl.textContent = 'Weekend — Reopens Sun 18:00 NY';
+          } else if (mins >= 120 && mins < 300) {
+            kzEl.textContent = '🥇 Gold C1 Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'London Open (02:00–05:00 NY)';
+          } else if ((mins >= 420 && mins < 500) || (mins >= 520 && mins < 555)) {
+            kzEl.textContent = '🥇 Gold C2 Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'NY Pre-Market (07:00–09:15 NY)';
+          } else if (mins >= 555 && mins < 660) {
+            kzEl.textContent = solo ? '🥇 Gold C3 Active' : '⚡ Nasdaq C3 Active';
+            kzEl.style.color = 'var(--blue)';
+            nextEl.textContent = 'NY Open (09:15–11:00 NY)';
+          } else if (mins >= 660 && mins < 765) {
+            kzEl.textContent = solo ? '🥇 Gold C4 Active' : '⚡ Nasdaq C4 Active';
+            kzEl.style.color = 'var(--blue)';
+            nextEl.textContent = 'NY Mid-Session (11:00–12:45 NY)';
+          } else {
+            kzEl.textContent = '🛡️ Standby / Off-KZ';
+            kzEl.style.color = 'var(--amber)';
+            if (mins < 120) nextEl.textContent = 'Next: Gold C1 at 02:00 NY';
+            else if (mins < 420) nextEl.textContent = 'Next: Gold C2 at 07:00 NY';
+            else nextEl.textContent = 'Next: Gold C1 tomorrow 02:00 NY';
+          }
         }
 
         updateWatchdogBadge(isWeekend);
+        updateNewsCountdown();
       } catch (e) {}
     }
 
@@ -1335,7 +1618,7 @@
       document.getElementById('shield-remaining').textContent = `Max Loss Buffer: ${Math.max(0, acc.maxDD - ddVal).toFixed(2)}% left`;
 
       const statePill = document.getElementById('live-state-pill');
-      statePill.textContent = d.has_open_position ? '⚡ Engine Active (Position Masked)' : '🛡️ Flat — Scanning Killzones';
+      statePill.textContent = d.has_open_position ? '⚡ Engine Active (Position Masked)' : (activeAccountId === 'ftmo' ? '🛡️ Flat — Guard v2 Active (3-Sleeve)' : '🛡️ Flat — Scanning Killzones');
 
       if (d.telegram_channel_url) {
         const link = document.getElementById('tg-channel-link');
@@ -1343,10 +1626,225 @@
         link.style.display = 'inline-flex';
       }
 
+      if (Array.isArray(d.economic_news)) {
+        allEconomicNews = d.economic_news;
+      }
+      renderEconomicNewsPanel();
       allDeals = Array.isArray(d.deals) ? d.deals : [];
       renderDailySummaryAndStreak();
       updateNyClockAndSession();
       refreshFilteredViews(emptyText);
+    }
+
+
+    // ==================== ECONOMIC NEWS RADAR ENGINE ====================
+    let allEconomicNews = [];
+    let newsImpactMode = 'HIGH'; // 'HIGH' | 'ALL'
+    let newsCcyMode = 'BOTH';    // 'BOTH' | 'USD' | 'EUR'
+
+    function getActiveNewsCurrencies() {
+      if (newsCcyMode === 'USD') return ['USD'];
+      if (newsCcyMode === 'EUR') return ['EUR'];
+      return ['USD', 'EUR'];
+    }
+
+    function describeEconomicEvent(title, ccy, impact) {
+      const t = (title || '').toLowerCase();
+      const targetEngines = ccy === 'EUR' ? 'S2C (GER40.cash)' : 'S2A + S3 (US100.cash / XAUUSD)';
+
+      const rules = [
+        { k: ['non-farm', 'nonfarm', 'nfp'], exp: 'US Non-Farm Payrolls — premier measure of US job creation and labor market strength.', imp: 'Extreme volatility & spread expansion on ' + targetEngines + '. News Guard blocks entries around release.' },
+        { k: ['fomc', 'federal funds rate', 'fed interest rate'], exp: 'Federal Reserve interest rate decision and FOMC policy statement governing global liquidity.', imp: 'Maximum whipsaw risk on ' + targetEngines + '. Entries halted by Guard v2 during release window.' },
+        { k: ['powell', 'fed chair'], exp: 'Federal Reserve Chair speech or press conference on rates, inflation, and policy outlook.', imp: 'Sudden directional spikes on ' + targetEngines + ' — unexpected remarks trigger sharp reversals.' },
+        { k: ['core cpi', 'cpi'], exp: 'Consumer Price Index (Inflation) — primary inflation gauge driving central bank rate expectations.', imp: 'High-impact catalyst on ' + targetEngines + ': hotter-than-expected CPI typically pressures indices lower.' },
+        { k: ['core pce', 'pce price'], exp: 'Personal Consumption Expenditures Price Index — the Federal Reserve preferred inflation measure.', imp: 'Direct repricing of rate-cut odds on ' + targetEngines + ' with fast 08:30 NY impulses.' },
+        { k: ['ppi'], exp: 'Producer Price Index — wholesale/factory-gate inflation, often an early leading indicator for CPI.', imp: 'Moderate-to-high volatility burst on ' + targetEngines + ' at 08:30 NY.' },
+        { k: ['gdp'], exp: 'Gross Domestic Product — broadest measure of economic growth or contraction.', imp: 'Strong directional repricing on ' + targetEngines + ' depending on growth vs. yield reaction.' },
+        { k: ['retail sales'], exp: 'Monthly retail spending — tracks consumer demand, the largest driver of GDP.', imp: 'Sharp 08:30 NY volatility spike and spread widening on ' + targetEngines + '.' },
+        { k: ['unemployment claims', 'jobless claims'], exp: 'Weekly initial unemployment filings — high-frequency pulse on US labor market cooling.', imp: 'Moderate-to-high pre-market move on ' + targetEngines + ' ahead of the 09:30 NY open.' },
+        { k: ['unemployment rate', 'average hourly earnings'], exp: 'Headline jobless rate and wage growth — key inflation & labor components released alongside NFP.', imp: 'High volatility and slippage risk on ' + targetEngines + '; Guard v2 blocks entries.' },
+        { k: ['ism manufacturing', 'ism services', 'pmi'], exp: 'Purchasing Managers Index (ISM / PMI) — business activity survey (above 50 = expansion, below 50 = contraction).', imp: 'Strong 09:45–10:00 NY catalyst on ' + targetEngines + ', right inside the S3 ORB breakout window.' },
+        { k: ['adp'], exp: 'ADP Private Sector Employment report — early preview ahead of official NFP payrolls.', imp: 'Moderate-to-high 08:15 NY move on ' + targetEngines + ' when diverging from consensus.' },
+        { k: ['jolts'], exp: 'Job Openings and Labor Turnover Survey — measures labor demand tightness.', imp: 'High-impact 10:00 NY release overlapping S3 ORB; protected by Guard v2 News Filter.' },
+        { k: ['consumer confidence', 'michigan', 'uom'], exp: 'Consumer sentiment and inflation expectations survey.', imp: '10:00 NY volatility burst on ' + targetEngines + ', especially if inflation expectations jump.' },
+        { k: ['ecb', 'main refinancing', 'monetary policy'], exp: 'European Central Bank interest rate decision and Eurozone monetary policy statement.', imp: 'Extreme volatility & spread spike on ' + targetEngines + ' (GER40.cash). Blocked by Guard v2.' },
+        { k: ['lagarde'], exp: 'ECB President Christine Lagarde speech or press conference on Eurozone rates and growth.', imp: 'Direct intraday repricing on ' + targetEngines + ' during London / NY AM overlap.' },
+        { k: ['german', 'ifo', 'zew'], exp: 'Key German macro release (CPI inflation, Ifo Business Climate, ZEW Sentiment, or Retail/PMI).', imp: 'Direct catalyst for ' + targetEngines + ' — Germany is the core engine of GER40.cash.' },
+        { k: ['durable goods'], exp: 'Orders for long-lasting manufactured goods — gauge of corporate investment confidence.', imp: 'Moderate pre-open impulse on ' + targetEngines + ' at 08:30 NY.' },
+      ];
+
+      for (const r of rules) {
+        if (r.k.some(kw => t.includes(kw))) return { exp: r.exp, imp: r.imp };
+      }
+      if (impact === 'High') {
+        return {
+          exp: 'High-impact ' + ccy + ' macroeconomic release closely watched by institutional desks.',
+          imp: 'Elevated volatility & spread expansion risk on ' + targetEngines + '. Guard v2 blocks entries around release.'
+        };
+      }
+      return {
+        exp: 'Medium-impact ' + ccy + ' economic indicator providing secondary macro context.',
+        imp: 'Localized intraday reaction possible on ' + targetEngines + '; Spread Shield remains active.'
+      };
+    }
+
+    function getFilteredUpcomingNews() {
+      const nowMs = Date.now();
+      const ccys = getActiveNewsCurrencies();
+      return allEconomicNews
+        .map(ev => ({ ...ev, ts: Date.parse(ev.date) }))
+        .filter(ev => !isNaN(ev.ts) && ccys.includes(ev.country))
+        .filter(ev => newsImpactMode === 'ALL' ? (ev.impact === 'High' || ev.impact === 'Medium') : (ev.impact === 'High'))
+        .filter(ev => ev.ts >= (nowMs - 15 * 60 * 1000))
+        .sort((a, b) => a.ts - b.ts);
+    }
+
+    function formatCountdownDiff(diffMs) {
+      if (diffMs <= 0) {
+        const agoMin = Math.floor(Math.abs(diffMs) / 60000);
+        return `LIVE (+${agoMin}m)`;
+      }
+      const totalSec = Math.floor(diffMs / 1000);
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      const pad = n => String(n).padStart(2, '0');
+      return d > 0 ? `${d}d ${pad(h)}:${pad(m)}:${pad(s)}` : `${pad(h)}:${pad(m)}:${pad(s)}`;
+    }
+
+    function formatEventTimes(ts) {
+      try {
+        const dt = new Date(ts);
+        const ny = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/New_York', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+        }).format(dt);
+        const loc = new Intl.DateTimeFormat('en-GB', {
+          hour: '2-digit', minute: '2-digit', hour12: false
+        }).format(dt);
+        return `${ny} NY • ${loc} Local`;
+      } catch (e) {
+        return new Date(ts).toISOString().slice(5, 16).replace('T', ' ') + ' UTC';
+      }
+    }
+
+    function updateNewsCountdown() {
+      const hero = document.getElementById('news-hero');
+      const pill = document.getElementById('news-guard-pill');
+      const titleEl = document.getElementById('news-next-title');
+      const metaEl = document.getElementById('news-next-meta');
+      const expEl = document.getElementById('news-next-explain');
+      const cdEl = document.getElementById('news-countdown');
+      const timeEl = document.getElementById('news-next-time');
+      if (!hero) return;
+
+      const ccys = getActiveNewsCurrencies();
+      const scopeEl = document.getElementById('news-scope-pill');
+      if (scopeEl) {
+        if (newsCcyMode === 'USD') scopeEl.textContent = '🇺🇸 USD (US100 / XAUUSD)';
+        else if (newsCcyMode === 'EUR') scopeEl.textContent = '🇪🇺 EUR (GER40.cash)';
+        else scopeEl.textContent = '🇺🇸 USD (US100/XAU) + 🇪🇺 EUR (GER40)';
+      }
+
+      const nowMs = Date.now();
+      const highUpcoming = allEconomicNews
+        .map(ev => ({ ...ev, ts: Date.parse(ev.date) }))
+        .filter(ev => !isNaN(ev.ts) && ccys.includes(ev.country) && ev.impact === 'High' && ev.ts >= (nowMs - 15 * 60 * 1000))
+        .sort((a, b) => a.ts - b.ts);
+
+      hero.classList.remove('state-lock', 'state-warn');
+      pill.classList.remove('clear', 'warn', 'lock');
+
+      if (!allEconomicNews.length) {
+        pill.classList.add('clear');
+        pill.textContent = '⏳ AWAITING SYNC';
+        titleEl.textContent = 'Awaiting Economic Calendar from Local Bridge (v12.4)';
+        metaEl.textContent = 'Auto-refreshes every 30 min • Zero MT5/FTMO requests';
+        expEl.textContent = '';
+        cdEl.textContent = '--:--:--';
+        timeEl.textContent = 'NY --:-- • Local --:--';
+        return;
+      }
+
+      if (!highUpcoming.length) {
+        pill.classList.add('clear');
+        pill.textContent = '🟢 CLEAR — No High-Impact Left';
+        titleEl.textContent = 'All High-Impact Events Completed for This Week';
+        metaEl.textContent = 'Next weekly calendar loads automatically at week open';
+        expEl.textContent = 'News Guard is clear for the selected currencies. Spread, Margin, and Session shields remain active.';
+        cdEl.textContent = 'CLEAR';
+        timeEl.textContent = 'No High-Impact Remaining';
+        return;
+      }
+
+      const nextEv = highUpcoming[0];
+      const diffMs = nextEv.ts - nowMs;
+      const flag = nextEv.country === 'EUR' ? '🇪🇺 EUR' : '🇺🇸 USD';
+      const info = describeEconomicEvent(nextEv.title, nextEv.country, nextEv.impact);
+
+      if (diffMs <= 15 * 60 * 1000) {
+        hero.classList.add('state-lock');
+        pill.classList.add('lock');
+        pill.textContent = '🔴 NEWS GUARD LOCK — Entry Window Paused';
+      } else if (diffMs <= 2 * 3600 * 1000) {
+        hero.classList.add('state-warn');
+        pill.classList.add('warn');
+        pill.textContent = '🟡 APPROACHING — High-Impact Release Soon';
+      } else {
+        pill.classList.add('clear');
+        pill.textContent = '🟢 CLEAR — Entries Allowed';
+      }
+
+      titleEl.textContent = `${flag} • ${nextEv.title}`;
+      const fpParts = [];
+      if (nextEv.forecast) fpParts.push(`Forecast: ${nextEv.forecast}`);
+      if (nextEv.previous) fpParts.push(`Prev: ${nextEv.previous}`);
+      metaEl.textContent = fpParts.length ? fpParts.join(' • ') : 'High-Impact Macro Release';
+      expEl.innerHTML = `<strong>What it is:</strong> ${info.exp}<br><span style="color:#93c5fd;"><strong>Engine Impact:</strong> ${info.imp}</span>`;
+      cdEl.textContent = formatCountdownDiff(diffMs);
+      timeEl.textContent = formatEventTimes(nextEv.ts);
+    }
+
+    function renderEconomicNewsPanel() {
+      updateNewsCountdown();
+      const listEl = document.getElementById('news-list');
+      if (!listEl) return;
+
+      if (!allEconomicNews.length) {
+        listEl.innerHTML = '<div class="news-empty">Awaiting live economic calendar feed from local bridge (apex_live_bridge.py v12.4)...</div>';
+        return;
+      }
+
+      const items = getFilteredUpcomingNews().slice(0, 8);
+      if (!items.length) {
+        listEl.innerHTML = '<div class="news-empty">✅ No remaining events matching this filter for the current week.</div>';
+        return;
+      }
+
+      const nowMs = Date.now();
+      listEl.innerHTML = items.map(ev => {
+        const flag = ev.country === 'EUR' ? '🇪🇺 EUR' : '🇺🇸 USD';
+        const isHigh = ev.impact === 'High';
+        const info = describeEconomicEvent(ev.title, ev.country, ev.impact);
+        const fp = [
+          ev.forecast ? `Fcst: ${ev.forecast}` : '',
+          ev.previous ? `Prev: ${ev.previous}` : ''
+        ].filter(Boolean).join(' | ');
+        return `
+          <div class="news-item ${isHigh ? 'imp-high' : 'imp-med'}">
+            <div class="news-item-top">
+              <div class="news-item-head">
+                <span class="news-imp-tag ${isHigh ? 'high' : 'med'}">${isHigh ? 'HIGH' : 'MED'}</span>
+                <span>${flag}</span>
+                <span>${ev.title}</span>
+              </div>
+              <div class="news-meta-right">${formatEventTimes(ev.ts)} • <strong>${formatCountdownDiff(ev.ts - nowMs)}</strong>${fp ? ' • ' + fp : ''}</div>
+            </div>
+            <div class="news-item-desc"><strong>Summary:</strong> ${info.exp}</div>
+            <div class="news-item-impact"><strong>Impact:</strong> ${info.imp}</div>
+          </div>
+        `;
+      }).join('');
     }
 
     async function syncVault() {
@@ -1392,6 +1890,8 @@
           dealsPage = 1;
           clearChartPointer();
           applyAccountChrome();
+          renderEconomicNewsPanel();
+          updateNyClockAndSession();
           syncVault();
         });
       });
@@ -1445,7 +1945,26 @@
         if (dealsPage < totalPages) { dealsPage += 1; renderDealsPage(); }
       });
 
+      document.querySelectorAll('#news-ccy-toggle .news-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#news-ccy-toggle .news-toggle-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          newsCcyMode = btn.dataset.ccy;
+          renderEconomicNewsPanel();
+        });
+      });
+
+      document.querySelectorAll('#news-impact-toggle .news-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#news-impact-toggle .news-toggle-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          newsImpactMode = btn.dataset.imp;
+          renderEconomicNewsPanel();
+        });
+      });
+
       applyAccountChrome();
+      renderEconomicNewsPanel();
       updateNyClockAndSession();
       setInterval(updateNyClockAndSession, 1000);
       syncVault();
