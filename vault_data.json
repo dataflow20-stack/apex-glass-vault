@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:19:22.065815+00:00",
+  "updated_at": "2026-12-11T13:30:01.744838+00:00",
   "net_return_pct": 0.96,
   "total_r": 0.96,
   "current_dd_pct": 2.4,
@@ -10,8 +10,601 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": null,
-  "economic_news": [],
+  "economic_news_updated_at": "2026-12-11T13:30:01.729234+00:00",
+  "economic_news": [
+    {
+      "title": "Baker Hughes Gas Rig Count",
+      "country": "USD",
+      "date": "2026-12-11T19:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "127"
+    },
+    {
+      "title": "3-Month Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-14T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "German Wholesale Prices MoM",
+      "country": "EUR",
+      "date": "2026-12-15T07:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.4%"
+    },
+    {
+      "title": "German Wholesale Prices YoY",
+      "country": "EUR",
+      "date": "2026-12-15T07:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "8.8%"
+    },
+    {
+      "title": "German ZEW Economic Sentiment Index",
+      "country": "EUR",
+      "date": "2026-12-15T10:00:00.000Z",
+      "impact": "High",
+      "forecast": "31",
+      "previous": "35.6"
+    },
+    {
+      "title": "ZEW Economic Sentiment Index",
+      "country": "EUR",
+      "date": "2026-12-15T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "26.5"
+    },
+    {
+      "title": "Industrial Production MoM",
+      "country": "EUR",
+      "date": "2026-12-15T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "-0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "title": "Reserve Assets",
+      "country": "EUR",
+      "date": "2026-12-15T11:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1762.5\u20ac"
+    },
+    {
+      "title": "ADP Employment Change Weekly",
+      "country": "USD",
+      "date": "2026-12-15T13:15:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "9000"
+    },
+    {
+      "title": "NY Empire State Manufacturing Index",
+      "country": "USD",
+      "date": "2026-12-15T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "7.8"
+    },
+    {
+      "title": "PPI MoM",
+      "country": "USD",
+      "date": "2026-12-15T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "Core PPI MoM",
+      "country": "USD",
+      "date": "2026-12-15T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PPI Machinery Manufacturing",
+      "country": "USD",
+      "date": "2026-12-15T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "200.8"
+    },
+    {
+      "title": "NOPA Soybean Oil Stocks",
+      "country": "USD",
+      "date": "2026-12-15T17:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1.171"
+    },
+    {
+      "title": "Net Long-term TIC Flows",
+      "country": "USD",
+      "date": "2026-12-15T21:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "155.3$"
+    },
+    {
+      "title": "API Crude Oil Stock Change",
+      "country": "USD",
+      "date": "2026-12-15T21:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "2.231"
+    },
+    {
+      "title": "German S&P Global Composite PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T08:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "55.4",
+      "previous": ""
+    },
+    {
+      "title": "German S&P Global Manufacturing PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T08:30:00.000Z",
+      "impact": "High",
+      "forecast": "54.7",
+      "previous": ""
+    },
+    {
+      "title": "German S&P Global Services PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T08:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "54.8",
+      "previous": ""
+    },
+    {
+      "title": "S&P Global Composite PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T09:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "52",
+      "previous": ""
+    },
+    {
+      "title": "S&P Global Manufacturing PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T09:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "53",
+      "previous": ""
+    },
+    {
+      "title": "S&P Global Services PMI Flash",
+      "country": "EUR",
+      "date": "2026-12-16T09:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "51.5",
+      "previous": ""
+    },
+    {
+      "title": "Balance of Trade",
+      "country": "EUR",
+      "date": "2026-12-16T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-10.3\u20ac"
+    },
+    {
+      "title": "Balance of Trade s.a",
+      "country": "EUR",
+      "date": "2026-12-16T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 5/1 ARM Contract Rate",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.4%"
+    },
+    {
+      "title": "MBA 5/1 ARM Effective Rate",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.74%"
+    },
+    {
+      "title": "MBA 15-Year Mortgage Contract Rate",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.73%"
+    },
+    {
+      "title": "MBA 15-Year Mortgage Effective Rate",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.95%"
+    },
+    {
+      "title": "MBA 15-Year Mortgage Points",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.9%"
+    },
+    {
+      "title": "MBA 30-Year Mortgage Rate",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "7.35%"
+    },
+    {
+      "title": "MBA 5/1 ARM Points",
+      "country": "USD",
+      "date": "2026-12-16T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.93%"
+    },
+    {
+      "title": "Retail Sales Ex Autos MoM",
+      "country": "USD",
+      "date": "2026-12-16T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.6%"
+    },
+    {
+      "title": "Retail Sales MoM",
+      "country": "USD",
+      "date": "2026-12-16T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.2%"
+    },
+    {
+      "title": "Industrial Production MoM",
+      "country": "USD",
+      "date": "2026-12-16T14:15:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-0.4%"
+    },
+    {
+      "title": "S&P Global Services PMI Flash",
+      "country": "USD",
+      "date": "2026-12-16T14:45:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "S&P Global Composite PMI Flash",
+      "country": "USD",
+      "date": "2026-12-16T14:45:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "S&P Global Manufacturing PMI Flash",
+      "country": "USD",
+      "date": "2026-12-16T14:45:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Business Inventories MoM",
+      "country": "USD",
+      "date": "2026-12-16T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.5%"
+    },
+    {
+      "title": "NAHB Housing Market Index",
+      "country": "USD",
+      "date": "2026-12-16T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "25"
+    },
+    {
+      "title": "EIA Crude Oil Stocks Change",
+      "country": "USD",
+      "date": "2026-12-16T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "2.36"
+    },
+    {
+      "title": "EIA Gasoline Stocks Change",
+      "country": "USD",
+      "date": "2026-12-16T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "4.42"
+    },
+    {
+      "title": "EIA Crude Oil Exports Change",
+      "country": "USD",
+      "date": "2026-12-16T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-0.18"
+    },
+    {
+      "title": "German Ifo Business Climate",
+      "country": "EUR",
+      "date": "2026-12-17T09:00:00.000Z",
+      "impact": "High",
+      "forecast": "90.7",
+      "previous": "90.6"
+    },
+    {
+      "title": "HICP Excluding Tobacco",
+      "country": "EUR",
+      "date": "2026-12-17T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "104.78"
+    },
+    {
+      "title": "Deposit Facility Rate",
+      "country": "EUR",
+      "date": "2026-12-17T13:15:00.000Z",
+      "impact": "High",
+      "forecast": "2.75%",
+      "previous": ""
+    },
+    {
+      "title": "ECB Interest Rate Decision",
+      "country": "EUR",
+      "date": "2026-12-17T13:15:00.000Z",
+      "impact": "High",
+      "forecast": "2.9%",
+      "previous": ""
+    },
+    {
+      "title": "United States-Imports/Exports-Export Prices YY *",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "11.63%"
+    },
+    {
+      "title": "Export Prices MoM",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1.1%"
+    },
+    {
+      "title": "Import Prices MoM",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1.1%"
+    },
+    {
+      "title": "Housing Starts",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "1.309"
+    },
+    {
+      "title": "Housing Starts MoM",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "9.9%"
+    },
+    {
+      "title": "Building Permits Prel",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "1.295"
+    },
+    {
+      "title": "Building Permits MoM Prel",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-7.4%"
+    },
+    {
+      "title": "Philadelphia Fed Manufacturing Index",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.3"
+    },
+    {
+      "title": "USDA Pork Net Export Sales",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "35.5"
+    },
+    {
+      "title": "USDA Pork Gross Export Sales",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "39.4"
+    },
+    {
+      "title": "Initial Jobless Claims",
+      "country": "USD",
+      "date": "2026-12-17T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "193"
+    },
+    {
+      "title": "Pending Home Sales Index",
+      "country": "USD",
+      "date": "2026-12-17T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "63"
+    },
+    {
+      "title": "Pending Home Sales MoM",
+      "country": "USD",
+      "date": "2026-12-17T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-4.7%"
+    },
+    {
+      "title": "4-Week Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-17T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-17T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-17T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "German PPI YoY",
+      "country": "EUR",
+      "date": "2026-12-18T07:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "8%",
+      "previous": "8.1%"
+    },
+    {
+      "title": "German GfK Consumer Confidence",
+      "country": "EUR",
+      "date": "2026-12-18T07:00:00.000Z",
+      "impact": "High",
+      "forecast": "-29",
+      "previous": "-30.2"
+    },
+    {
+      "title": "Current Account s.a",
+      "country": "EUR",
+      "date": "2026-12-18T09:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "12.5\u20ac"
+    },
+    {
+      "title": "Construction Output MoM",
+      "country": "EUR",
+      "date": "2026-12-18T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Current Account",
+      "country": "USD",
+      "date": "2026-12-18T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-246$"
+    },
+    {
+      "title": "Michigan Consumer Sentiment Final",
+      "country": "USD",
+      "date": "2026-12-18T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "51.5"
+    },
+    {
+      "title": "Baker Hughes Gas Rig Count",
+      "country": "USD",
+      "date": "2026-12-18T19:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
   "deals": [
     {
       "date": "2026-11-10",
