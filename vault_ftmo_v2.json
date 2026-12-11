@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:46:26.257915+00:00",
+  "updated_at": "2026-12-11T19:01:34.311867+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-11T18:31:22.576658+00:00",
+  "economic_news_updated_at": "2026-12-11T19:01:30.750184+00:00",
   "economic_news": [
     {
       "title": "Baker Hughes Gas Rig Count",
