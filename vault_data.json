@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:47:10.434293+00:00",
+  "updated_at": "2026-12-11T21:02:17.523895+00:00",
   "net_return_pct": 1.04,
   "total_r": 1.04,
   "current_dd_pct": 2.32,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-11T20:32:04.397433+00:00",
+  "economic_news_updated_at": "2026-12-11T21:02:17.523895+00:00",
   "economic_news": [
-    {
-      "title": "Baker Hughes Gas Rig Count",
-      "country": "USD",
-      "date": "2026-12-11T19:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "127"
-    },
     {
       "title": "3-Month Bill Auction Allotted at High",
       "country": "USD",
