@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:56:33.862524+00:00",
+  "updated_at": "2026-12-12T18:11:36.438078+00:00",
   "net_return_pct": -3.39,
   "total_r": -5.22,
   "current_dd_pct": 3.39,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-12T17:37:48.546701+00:00",
+  "economic_news_updated_at": "2026-12-12T18:07:54.362074+00:00",
   "economic_news": [
     {
       "title": "3-Month Bill Auction Allotted at High",
