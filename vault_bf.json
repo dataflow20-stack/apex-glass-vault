@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:55:09.916811+00:00",
+  "updated_at": "2026-12-13T15:10:13.636441+00:00",
   "net_return_pct": -3.39,
   "total_r": -5.22,
   "current_dd_pct": 3.39,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-13T14:39:57.695372+00:00",
+  "economic_news_updated_at": "2026-12-13T15:10:05.666024+00:00",
   "economic_news": [
     {
       "title": "3-Month Bill Auction Allotted at High",
@@ -603,6 +603,14 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "-0.06"
+    },
+    {
+      "title": "Consumer Confidence Flash",
+      "country": "EUR",
+      "date": "2026-12-21T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-16.9"
     }
   ],
   "deals": [
