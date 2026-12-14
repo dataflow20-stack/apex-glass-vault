@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:32:38.823000+00:00",
+  "updated_at": "2026-12-14T21:47:42.291199+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T21:13:37.984405+00:00",
+  "economic_news_updated_at": "2026-12-14T21:43:46.353313+00:00",
   "economic_news": [
     {
       "title": "German Wholesale Prices MoM",
@@ -720,6 +720,14 @@
       "title": "20-Year Bond Auction Total Accepted",
       "country": "USD",
       "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "API Crude Oil Stock Change",
+      "country": "USD",
+      "date": "2026-12-22T21:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
