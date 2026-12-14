@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:59:06.118300+00:00",
+  "updated_at": "2026-12-14T23:14:11.177298+00:00",
   "net_return_pct": -3.93,
   "total_r": -6.05,
   "current_dd_pct": 3.93,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T22:44:02.301478+00:00",
+  "economic_news_updated_at": "2026-12-14T23:14:11.177298+00:00",
   "economic_news": [
     {
       "title": "German Wholesale Prices MoM",
