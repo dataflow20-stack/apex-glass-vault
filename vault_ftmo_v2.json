@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:31:29.821380+00:00",
+  "updated_at": "2026-12-14T16:46:33.939822+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T16:12:20.386453+00:00",
+  "economic_news_updated_at": "2026-12-14T16:42:27.747939+00:00",
   "economic_news": [
     {
       "title": "3-Month Bill Auction Allotted at High",
@@ -18,7 +18,7 @@
       "date": "2026-12-14T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "87.67%"
     },
     {
       "title": "3-Month Bill Auction Bid-to-Cover",
@@ -26,7 +26,7 @@
       "date": "2026-12-14T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "2.61"
     },
     {
       "title": "3-Month Bill Auction Total Accepted",
@@ -42,7 +42,7 @@
       "date": "2026-12-14T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "29.27%"
     },
     {
       "title": "6-Month Bill Auction Bid-to-Cover",
@@ -50,7 +50,7 @@
       "date": "2026-12-14T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "2.83"
     },
     {
       "title": "6-Month Bill Auction Total Accepted",
@@ -58,7 +58,7 @@
       "date": "2026-12-14T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "88.2875$"
     },
     {
       "title": "German Wholesale Prices MoM",
@@ -699,6 +699,30 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "103.3"
+    },
+    {
+      "title": "52-Week Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-22T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "52-Week Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-22T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "52-Week Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-22T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "deals": [
