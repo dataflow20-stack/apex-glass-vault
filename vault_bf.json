@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T18:27:56.698791+00:00",
+  "updated_at": "2026-12-14T18:43:00.769911+00:00",
   "net_return_pct": -3.93,
   "total_r": -6.05,
   "current_dd_pct": 3.93,
@@ -10,56 +10,8 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T18:12:53.546664+00:00",
+  "economic_news_updated_at": "2026-12-14T18:43:00.754289+00:00",
   "economic_news": [
-    {
-      "title": "3-Month Bill Auction Allotted at High",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "87.67%"
-    },
-    {
-      "title": "3-Month Bill Auction Bid-to-Cover",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "2.61"
-    },
-    {
-      "title": "3-Month Bill Auction Total Accepted",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "6-Month Bill Auction Allotted at High",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "29.27%"
-    },
-    {
-      "title": "6-Month Bill Auction Bid-to-Cover",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "2.83"
-    },
-    {
-      "title": "6-Month Bill Auction Total Accepted",
-      "country": "USD",
-      "date": "2026-12-14T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "88.2875$"
-    },
     {
       "title": "German Wholesale Prices MoM",
       "country": "EUR",
