@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T17:57:51.193246+00:00",
+  "updated_at": "2026-12-14T18:12:54.730599+00:00",
   "net_return_pct": 1.38,
   "total_r": 1.38,
   "current_dd_pct": 1.98,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T17:42:45.417413+00:00",
+  "economic_news_updated_at": "2026-12-14T18:12:53.546664+00:00",
   "economic_news": [
     {
       "title": "3-Month Bill Auction Allotted at High",
@@ -720,6 +720,54 @@
       "title": "52-Week Bill Auction Total Accepted",
       "country": "USD",
       "date": "2026-12-22T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "20-Year Bond Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "20-Year Bond Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "20-Year Bond Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-22T18:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
