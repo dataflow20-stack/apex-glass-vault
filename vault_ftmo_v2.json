@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:57:05.289938+00:00",
+  "updated_at": "2026-12-14T15:12:09.246539+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-14T14:41:55.675531+00:00",
+  "economic_news_updated_at": "2026-12-14T15:12:02.653949+00:00",
   "economic_news": [
     {
       "title": "3-Month Bill Auction Allotted at High",
@@ -691,6 +691,14 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "9000"
+    },
+    {
+      "title": "CB Consumer Confidence",
+      "country": "USD",
+      "date": "2026-12-22T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "103.3"
     }
   ],
   "deals": [
