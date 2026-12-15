@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:32:53.838089+00:00",
+  "updated_at": "2026-12-15T13:47:58.360725+00:00",
   "net_return_pct": 3.59,
   "total_r": 3.59,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T13:17:50.099988+00:00",
+  "economic_news_updated_at": "2026-12-15T13:47:58.345114+00:00",
   "economic_news": [
     {
       "title": "ADP Employment Change Weekly",
@@ -34,7 +34,7 @@
       "date": "2026-12-15T13:30:00.000Z",
       "impact": "High",
       "forecast": "-0.2%",
-      "previous": "0.3%"
+      "previous": "0.1%"
     },
     {
       "title": "Core PPI MoM",
@@ -42,7 +42,7 @@
       "date": "2026-12-15T13:30:00.000Z",
       "impact": "Medium",
       "forecast": "0.2%",
-      "previous": "0.3%"
+      "previous": "0%"
     },
     {
       "title": "PPI Machinery Manufacturing",
@@ -50,7 +50,7 @@
       "date": "2026-12-15T13:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": "200.8"
+      "previous": "201.15"
     },
     {
       "title": "NOPA Soybean Oil Stocks",
@@ -731,6 +731,110 @@
       "impact": "Medium",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Personal Spending MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PCE Services Prices ex Energy & Housing MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PCE Prices ex Food, Energy & Housing MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PCE Price Index MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "0%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "Core PCE Price Index MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PCE Price Index YoY",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "3.8%"
+    },
+    {
+      "title": "Personal Income MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.7%"
+    },
+    {
+      "title": "GDP Price Index QoQ Final",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.1%"
+    },
+    {
+      "title": "GDP Growth Rate QoQ Final",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "2.2%"
+    },
+    {
+      "title": "PCE Prices ex Food, Energy & Housing QoQ Final",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "3.1%"
+    },
+    {
+      "title": "PCE Services Prices ex Energy & Housing QoQ Final",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "3.6%"
+    },
+    {
+      "title": "Durable Goods Orders MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "High",
+      "forecast": "",
+      "previous": "0.2%"
+    },
+    {
+      "title": "Durable Goods Orders Ex Transp MoM",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.5%"
     }
   ],
   "deals": [
