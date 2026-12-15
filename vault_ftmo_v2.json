@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:20:43.674430+00:00",
+  "updated_at": "2026-12-15T15:35:46.697786+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,16 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T14:48:13.827040+00:00",
+  "economic_news_updated_at": "2026-12-15T15:18:21.047861+00:00",
   "economic_news": [
-    {
-      "title": "ADP Employment Change Weekly",
-      "country": "USD",
-      "date": "2026-12-15T13:15:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "12000"
-    },
     {
       "title": "NY Empire State Manufacturing Index",
       "country": "USD",
@@ -835,6 +827,22 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "0.5%"
+    },
+    {
+      "title": "New Home Sales",
+      "country": "USD",
+      "date": "2026-12-23T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.701"
+    },
+    {
+      "title": "New Home Sales MoM",
+      "country": "USD",
+      "date": "2026-12-23T15:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "14.2%"
     }
   ],
   "deals": [
