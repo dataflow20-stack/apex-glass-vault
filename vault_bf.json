@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:33:42.707129+00:00",
+  "updated_at": "2026-12-15T16:48:46.782272+00:00",
   "net_return_pct": -3.85,
   "total_r": -5.93,
   "current_dd_pct": 3.85,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T16:18:38.126711+00:00",
+  "economic_news_updated_at": "2026-12-15T16:48:46.782272+00:00",
   "economic_news": [
     {
       "title": "NOPA Soybean Oil Stocks",
@@ -848,6 +848,30 @@
       "title": "EIA Crude Oil Exports Change",
       "country": "USD",
       "date": "2026-12-23T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "2-Year FRN Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-23T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "2-Year FRN Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-23T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "2-Year FRN Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-23T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
