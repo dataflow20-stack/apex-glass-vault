@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:02:45.731278+00:00",
+  "updated_at": "2026-12-15T13:17:50.115625+00:00",
   "net_return_pct": 3.59,
   "total_r": 3.59,
   "current_dd_pct": 0.0,
@@ -10,23 +10,15 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T12:47:42.249572+00:00",
+  "economic_news_updated_at": "2026-12-15T13:17:50.099988+00:00",
   "economic_news": [
-    {
-      "title": "Reserve Assets",
-      "country": "EUR",
-      "date": "2026-12-15T11:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "1762.5\u20ac"
-    },
     {
       "title": "ADP Employment Change Weekly",
       "country": "USD",
       "date": "2026-12-15T13:15:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": "9000"
+      "previous": "12000"
     },
     {
       "title": "NY Empire State Manufacturing Index",
@@ -594,7 +586,7 @@
       "date": "2026-12-22T13:15:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": "9000"
+      "previous": "1250"
     },
     {
       "title": "CB Consumer Confidence",
