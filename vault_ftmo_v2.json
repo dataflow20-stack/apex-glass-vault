@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:51:29.565678+00:00",
+  "updated_at": "2026-12-15T19:06:32.845677+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T18:19:09.584576+00:00",
+  "economic_news_updated_at": "2026-12-15T18:49:17.120982+00:00",
   "economic_news": [
     {
       "title": "NOPA Soybean Oil Stocks",
