@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:20:04.319978+00:00",
+  "updated_at": "2026-12-15T12:35:07.569780+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,32 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T11:47:25.758593+00:00",
+  "economic_news_updated_at": "2026-12-15T12:17:33.845158+00:00",
   "economic_news": [
-    {
-      "title": "German ZEW Economic Sentiment Index",
-      "country": "EUR",
-      "date": "2026-12-15T10:00:00.000Z",
-      "impact": "High",
-      "forecast": "31",
-      "previous": "35.6"
-    },
-    {
-      "title": "ZEW Economic Sentiment Index",
-      "country": "EUR",
-      "date": "2026-12-15T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "26.5"
-    },
-    {
-      "title": "Industrial Production MoM",
-      "country": "EUR",
-      "date": "2026-12-15T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "-0.1%",
-      "previous": "0.3%"
-    },
     {
       "title": "Reserve Assets",
       "country": "EUR",
@@ -704,6 +680,62 @@
       "title": "API Crude Oil Stock Change",
       "country": "USD",
       "date": "2026-12-22T21:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 5/1 ARM Contract Rate",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 5/1 ARM Effective Rate",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 15-Year Mortgage Contract Rate",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 15-Year Mortgage Effective Rate",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 15-Year Mortgage Points",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 30-Year Mortgage Rate",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "MBA 5/1 ARM Points",
+      "country": "USD",
+      "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
