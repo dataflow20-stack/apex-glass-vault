@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:35:35.240656+00:00",
+  "updated_at": "2026-12-15T23:50:40.370923+00:00",
   "net_return_pct": -4.0,
   "total_r": -6.16,
   "current_dd_pct": 4.0,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-3 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T23:20:31.727481+00:00",
+  "economic_news_updated_at": "2026-12-15T23:50:40.355320+00:00",
   "economic_news": [
-    {
-      "title": "API Crude Oil Stock Change",
-      "country": "USD",
-      "date": "2026-12-15T21:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "2.231"
-    },
     {
       "title": "German S&P Global Composite PMI Flash",
       "country": "EUR",
