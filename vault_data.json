@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:01:57.260640+00:00",
+  "updated_at": "2026-12-15T10:17:01.468875+00:00",
   "net_return_pct": 3.59,
   "total_r": 3.59,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T09:46:53.732219+00:00",
+  "economic_news_updated_at": "2026-12-15T10:17:01.468875+00:00",
   "economic_news": [
     {
       "title": "German ZEW Economic Sentiment Index",
@@ -34,7 +34,7 @@
       "date": "2026-12-15T10:00:00.000Z",
       "impact": "Medium",
       "forecast": "-0.1%",
-      "previous": "0.2%"
+      "previous": "0.3%"
     },
     {
       "title": "Reserve Assets",
@@ -163,14 +163,6 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "-10.3\u20ac"
-    },
-    {
-      "title": "Balance of Trade s.a",
-      "country": "EUR",
-      "date": "2026-12-16T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "MBA 5/1 ARM Contract Rate",
