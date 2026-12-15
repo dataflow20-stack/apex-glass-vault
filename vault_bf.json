@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:01:41.449020+00:00",
+  "updated_at": "2026-12-15T09:16:45.598673+00:00",
   "net_return_pct": -3.57,
   "total_r": -5.49,
   "current_dd_pct": 3.57,
@@ -10,24 +10,8 @@
   "damper_state": "TIER-2 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T08:46:38.137983+00:00",
+  "economic_news_updated_at": "2026-12-15T09:16:45.598673+00:00",
   "economic_news": [
-    {
-      "title": "German Wholesale Prices MoM",
-      "country": "EUR",
-      "date": "2026-12-15T07:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.4%"
-    },
-    {
-      "title": "German Wholesale Prices YoY",
-      "country": "EUR",
-      "date": "2026-12-15T07:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "8.8%"
-    },
     {
       "title": "German ZEW Economic Sentiment Index",
       "country": "EUR",
