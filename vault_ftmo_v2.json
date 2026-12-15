@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:51:42.522444+00:00",
+  "updated_at": "2026-12-15T20:06:45.672245+00:00",
   "net_return_pct": 0.0,
   "total_r": 0.0,
   "current_dd_pct": 0.0,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-15T19:19:24.843626+00:00",
+  "economic_news_updated_at": "2026-12-15T19:49:32.597128+00:00",
   "economic_news": [
     {
       "title": "Net Long-term TIC Flows",
