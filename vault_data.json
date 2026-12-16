@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:08:47.383048+00:00",
+  "updated_at": "2026-12-16T12:23:51.582169+00:00",
   "net_return_pct": 2.53,
   "total_r": 2.53,
   "current_dd_pct": 1.06,
@@ -10,24 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T11:53:44.081238+00:00",
+  "economic_news_updated_at": "2026-12-16T12:23:51.582169+00:00",
   "economic_news": [
-    {
-      "title": "Balance of Trade",
-      "country": "EUR",
-      "date": "2026-12-16T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "-10.9\u20ac"
-    },
-    {
-      "title": "Balance of Trade s.a",
-      "country": "EUR",
-      "date": "2026-12-16T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "-10.5\u20ac"
-    },
     {
       "title": "MBA 5/1 ARM Contract Rate",
       "country": "USD",
@@ -578,7 +562,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "6.15%"
     },
     {
       "title": "MBA 5/1 ARM Effective Rate",
@@ -586,7 +570,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "6.56%"
     },
     {
       "title": "MBA 15-Year Mortgage Contract Rate",
@@ -594,7 +578,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "6.59%"
     },
     {
       "title": "MBA 15-Year Mortgage Effective Rate",
@@ -602,7 +586,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "6.83%"
     },
     {
       "title": "MBA 15-Year Mortgage Points",
@@ -610,7 +594,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "0.97%"
     },
     {
       "title": "MBA 30-Year Mortgage Rate",
@@ -618,7 +602,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "7.32%"
     },
     {
       "title": "MBA 5/1 ARM Points",
@@ -626,7 +610,7 @@
       "date": "2026-12-23T12:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "1.1%"
     },
     {
       "title": "Personal Spending MoM",
