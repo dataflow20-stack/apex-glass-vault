@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:10:02.839506+00:00",
+  "updated_at": "2026-12-16T17:25:06.617351+00:00",
   "net_return_pct": -4.79,
   "total_r": -7.38,
   "current_dd_pct": 4.79,
@@ -10,24 +10,8 @@
   "damper_state": "TIER-3 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T16:54:57.776470+00:00",
+  "economic_news_updated_at": "2026-12-16T17:25:05.093414+00:00",
   "economic_news": [
-    {
-      "title": "Business Inventories MoM",
-      "country": "USD",
-      "date": "2026-12-16T15:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "0.7%",
-      "previous": "0.7%"
-    },
-    {
-      "title": "NAHB Housing Market Index",
-      "country": "USD",
-      "date": "2026-12-16T15:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "25",
-      "previous": "25"
-    },
     {
       "title": "EIA Ethanol Production",
       "country": "USD",
