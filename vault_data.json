@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:07:48.799803+00:00",
+  "updated_at": "2026-12-16T08:22:52.830744+00:00",
   "net_return_pct": 3.52,
   "total_r": 3.52,
   "current_dd_pct": 0.07,
@@ -8,9 +8,9 @@
   "profit_factor": 1.15,
   "total_trades": 91,
   "damper_state": "NORMAL",
-  "has_open_position": false,
+  "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T07:52:41.986789+00:00",
+  "economic_news_updated_at": "2026-12-16T08:22:49.673828+00:00",
   "economic_news": [
     {
       "title": "German S&P Global Composite PMI Flash",
