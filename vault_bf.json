@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:39:11.394090+00:00",
+  "updated_at": "2026-12-16T13:54:15.155099+00:00",
   "net_return_pct": -4.79,
   "total_r": -7.38,
   "current_dd_pct": 4.79,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-3 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T13:24:07.423152+00:00",
+  "economic_news_updated_at": "2026-12-16T13:54:15.139457+00:00",
   "economic_news": [
     {
       "title": "MBA 5/1 ARM Contract Rate",
@@ -82,7 +82,7 @@
       "date": "2026-12-16T13:30:00.000Z",
       "impact": "High",
       "forecast": "0%",
-      "previous": "0.2%"
+      "previous": "0.3%"
     },
     {
       "title": "Industrial Production MoM",
@@ -800,6 +800,30 @@
       "title": "Baker Hughes Gas Rig Count",
       "country": "USD",
       "date": "2026-12-23T19:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "USDA Pork Net Export Sales",
+      "country": "USD",
+      "date": "2026-12-24T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "USDA Pork Gross Export Sales",
+      "country": "USD",
+      "date": "2026-12-24T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Initial Jobless Claims",
+      "country": "USD",
+      "date": "2026-12-24T13:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
