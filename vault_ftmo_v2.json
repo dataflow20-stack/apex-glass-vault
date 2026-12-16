@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:35:23.707906+00:00",
+  "updated_at": "2026-12-16T14:50:28.148475+00:00",
   "net_return_pct": 2.39,
   "total_r": 1.37,
   "current_dd_pct": 0.0,
@@ -8,66 +8,10 @@
   "profit_factor": 239.45,
   "total_trades": 2,
   "damper_state": "NORMAL",
-  "has_open_position": false,
+  "has_open_position": true,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T13:54:15.139457+00:00",
+  "economic_news_updated_at": "2026-12-16T14:24:22.457702+00:00",
   "economic_news": [
-    {
-      "title": "MBA 5/1 ARM Contract Rate",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.4%"
-    },
-    {
-      "title": "MBA 5/1 ARM Effective Rate",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.74%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Contract Rate",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.73%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Effective Rate",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.95%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Points",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.9%"
-    },
-    {
-      "title": "MBA 30-Year Mortgage Rate",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "7.35%"
-    },
-    {
-      "title": "MBA 5/1 ARM Points",
-      "country": "USD",
-      "date": "2026-12-16T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.93%"
-    },
     {
       "title": "Retail Sales Ex Autos MoM",
       "country": "USD",
