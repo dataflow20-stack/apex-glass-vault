@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:47:14.875067+00:00",
+  "updated_at": "2026-12-16T18:02:18.369206+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,48 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T17:25:05.093414+00:00",
+  "economic_news_updated_at": "2026-12-16T17:55:12.254736+00:00",
   "economic_news": [
-    {
-      "title": "EIA Ethanol Production",
-      "country": "USD",
-      "date": "2026-12-16T15:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "1170"
-    },
-    {
-      "title": "EIA Ethanol Stocks",
-      "country": "USD",
-      "date": "2026-12-16T15:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "23992"
-    },
-    {
-      "title": "EIA Crude Oil Stocks Change",
-      "country": "USD",
-      "date": "2026-12-16T15:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "0.8",
-      "previous": "2.36"
-    },
-    {
-      "title": "EIA Gasoline Stocks Change",
-      "country": "USD",
-      "date": "2026-12-16T15:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "2",
-      "previous": "4.42"
-    },
-    {
-      "title": "EIA Crude Oil Exports Change",
-      "country": "USD",
-      "date": "2026-12-16T15:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "-0.18"
-    },
     {
       "title": "German Ifo Business Climate",
       "country": "EUR",
