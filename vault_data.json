@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:09:31.929065+00:00",
+  "updated_at": "2026-12-16T15:24:35.956008+00:00",
   "net_return_pct": 2.98,
   "total_r": 2.98,
   "current_dd_pct": 0.61,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T14:54:28.909155+00:00",
+  "economic_news_updated_at": "2026-12-16T15:24:35.956008+00:00",
   "economic_news": [
     {
       "title": "Retail Sales Ex Autos MoM",
@@ -66,7 +66,7 @@
       "date": "2026-12-16T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "0.7%",
-      "previous": "0.5%"
+      "previous": "0.7%"
     },
     {
       "title": "NAHB Housing Market Index",
