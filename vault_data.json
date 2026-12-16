@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:08:31.884135+00:00",
+  "updated_at": "2026-12-16T11:23:36.240782+00:00",
   "net_return_pct": 2.53,
   "total_r": 2.53,
   "current_dd_pct": 1.06,
@@ -10,32 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T10:53:28.656059+00:00",
+  "economic_news_updated_at": "2026-12-16T11:23:36.225178+00:00",
   "economic_news": [
-    {
-      "title": "S&P Global Composite PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T09:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "52",
-      "previous": ""
-    },
-    {
-      "title": "S&P Global Manufacturing PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T09:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "52.9",
-      "previous": ""
-    },
-    {
-      "title": "S&P Global Services PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T09:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "51.5",
-      "previous": ""
-    },
     {
       "title": "Balance of Trade",
       "country": "EUR",
