@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:04:35.983605+00:00",
+  "updated_at": "2026-12-16T11:19:40.315165+00:00",
   "net_return_pct": 2.39,
   "total_r": 1.37,
   "current_dd_pct": 0.0,
@@ -10,32 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T10:23:21.729903+00:00",
+  "economic_news_updated_at": "2026-12-16T10:53:28.656059+00:00",
   "economic_news": [
-    {
-      "title": "German S&P Global Composite PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T08:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "55.4",
-      "previous": ""
-    },
-    {
-      "title": "German S&P Global Manufacturing PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T08:30:00.000Z",
-      "impact": "High",
-      "forecast": "54.6",
-      "previous": ""
-    },
-    {
-      "title": "German S&P Global Services PMI Flash",
-      "country": "EUR",
-      "date": "2026-12-16T08:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "54.5",
-      "previous": ""
-    },
     {
       "title": "S&P Global Composite PMI Flash",
       "country": "EUR",
