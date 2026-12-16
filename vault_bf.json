@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:38:42.646535+00:00",
+  "updated_at": "2026-12-16T11:53:45.748349+00:00",
   "net_return_pct": -4.35,
   "total_r": -6.7,
   "current_dd_pct": 4.35,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-3 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-16T11:23:36.225178+00:00",
+  "economic_news_updated_at": "2026-12-16T11:53:44.081238+00:00",
   "economic_news": [
     {
       "title": "Balance of Trade",
