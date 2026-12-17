@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:14:53.090746+00:00",
+  "updated_at": "2026-12-17T12:29:56.707642+00:00",
   "net_return_pct": -4.51,
   "total_r": -6.93,
   "current_dd_pct": 4.51,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-3 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-17T11:59:47.115566+00:00",
+  "economic_news_updated_at": "2026-12-17T12:29:54.497491+00:00",
   "economic_news": [
-    {
-      "title": "HICP Excluding Tobacco",
-      "country": "EUR",
-      "date": "2026-12-17T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "104.78"
-    },
     {
       "title": "Deposit Facility Rate",
       "country": "EUR",
