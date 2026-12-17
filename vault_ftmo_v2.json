@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T04:33:16.935040+00:00",
+  "updated_at": "2026-12-17T04:48:20.418849+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-17T03:57:45.626155+00:00",
+  "economic_news_updated_at": "2026-12-17T04:27:52.824020+00:00",
   "economic_news": [
     {
       "title": "German Ifo Business Climate",
