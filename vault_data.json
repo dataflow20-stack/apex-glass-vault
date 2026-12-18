@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:07:41.743415+00:00",
+  "updated_at": "2026-12-18T09:22:44.710077+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.51,
   "current_dd_pct": 3.08,
@@ -10,24 +10,8 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T08:52:34.485519+00:00",
+  "economic_news_updated_at": "2026-12-18T09:22:40.439927+00:00",
   "economic_news": [
-    {
-      "title": "German PPI YoY",
-      "country": "EUR",
-      "date": "2026-12-18T07:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "8%",
-      "previous": "8.1%"
-    },
-    {
-      "title": "German GfK Consumer Confidence",
-      "country": "EUR",
-      "date": "2026-12-18T07:00:00.000Z",
-      "impact": "High",
-      "forecast": "-29.6",
-      "previous": "-30.1"
-    },
     {
       "title": "Current Account s.a",
       "country": "EUR",
