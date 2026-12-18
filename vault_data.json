@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:09:46.770710+00:00",
+  "updated_at": "2026-12-18T20:24:51.210779+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.51,
   "current_dd_pct": 3.08,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T19:54:41.741258+00:00",
+  "economic_news_updated_at": "2026-12-18T20:24:49.106390+00:00",
   "economic_news": [
     {
       "title": "Baker Hughes Gas Rig Count",
@@ -105,7 +105,7 @@
       "country": "USD",
       "date": "2026-12-22T15:00:00.000Z",
       "impact": "Medium",
-      "forecast": "98.3",
+      "forecast": "101.9",
       "previous": "103.3"
     },
     {
@@ -305,7 +305,7 @@
       "country": "USD",
       "date": "2026-12-23T13:30:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "1.9%",
       "previous": "6.1%"
     },
     {
@@ -337,7 +337,7 @@
       "country": "USD",
       "date": "2026-12-23T13:30:00.000Z",
       "impact": "High",
-      "forecast": "-0.4%",
+      "forecast": "-0.5%",
       "previous": "0.2%"
     },
     {
@@ -369,7 +369,7 @@
       "country": "USD",
       "date": "2026-12-23T13:30:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "190",
       "previous": "181"
     },
     {
@@ -377,7 +377,7 @@
       "country": "USD",
       "date": "2026-12-23T15:00:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "0.65",
       "previous": "0.701"
     },
     {
