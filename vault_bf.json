@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:08:37.584207+00:00",
+  "updated_at": "2026-12-18T14:23:40.917002+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T13:53:35.307632+00:00",
+  "economic_news_updated_at": "2026-12-18T14:23:40.917002+00:00",
   "economic_news": [
     {
       "title": "Current Account",
@@ -381,6 +381,14 @@
       "previous": "26.8"
     },
     {
+      "title": "Initial Jobless Claims",
+      "country": "USD",
+      "date": "2026-12-23T13:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "181"
+    },
+    {
       "title": "New Home Sales",
       "country": "USD",
       "date": "2026-12-23T15:00:00.000Z",
@@ -451,14 +459,6 @@
       "impact": "Medium",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "title": "Initial Jobless Claims",
-      "country": "USD",
-      "date": "2026-12-24T13:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "181"
     },
     {
       "title": "4-Week Bill Auction Allotted at High",
