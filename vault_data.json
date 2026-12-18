@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T08:22:27.723460+00:00",
-  "net_return_pct": 1.65,
-  "total_r": 1.65,
-  "current_dd_pct": 1.94,
+  "updated_at": "2026-12-18T08:35:26.903772+00:00",
+  "net_return_pct": 1.04,
+  "total_r": 1.04,
+  "current_dd_pct": 2.55,
   "max_dd_pct": 5.55,
-  "win_rate_pct": 48.0,
-  "profit_factor": 1.06,
-  "total_trades": 100,
-  "damper_state": "NORMAL",
-  "has_open_position": true,
+  "win_rate_pct": 47.5,
+  "profit_factor": 1.04,
+  "total_trades": 101,
+  "damper_state": "TIER-1 SHIELD",
+  "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
   "economic_news_updated_at": "2026-12-18T08:22:27.723460+00:00",
   "economic_news": [
@@ -1417,6 +1417,15 @@
       "type": "BUY",
       "pct": -0.79,
       "r_mult": -0.79
+    },
+    {
+      "date": "2026-12-18",
+      "time": "12-18 08:35",
+      "engine": "\ud83e\udd47 Gold M1",
+      "symbol": "XAUUSD",
+      "type": "BUY",
+      "pct": -0.61,
+      "r_mult": -0.61
     }
   ]
 }
