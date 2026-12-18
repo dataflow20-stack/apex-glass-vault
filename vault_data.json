@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:08:15.708458+00:00",
+  "updated_at": "2026-12-18T12:23:18.687285+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.51,
   "current_dd_pct": 3.08,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T11:53:11.787027+00:00",
+  "economic_news_updated_at": "2026-12-18T12:23:17.433580+00:00",
   "economic_news": [
-    {
-      "title": "Construction Output MoM",
-      "country": "EUR",
-      "date": "2026-12-18T10:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.59%"
-    },
     {
       "title": "Current Account",
       "country": "USD",
