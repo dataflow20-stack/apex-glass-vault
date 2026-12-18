@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:07:52.417576+00:00",
+  "updated_at": "2026-12-18T10:22:55.530995+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.51,
   "current_dd_pct": 3.08,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T09:52:46.371495+00:00",
+  "economic_news_updated_at": "2026-12-18T10:22:52.776536+00:00",
   "economic_news": [
     {
       "title": "Current Account s.a",
@@ -26,7 +26,7 @@
       "date": "2026-12-18T10:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "0.59%"
     },
     {
       "title": "Current Account",
