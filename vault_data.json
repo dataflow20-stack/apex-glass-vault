@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:42:55.741598+00:00",
+  "updated_at": "2026-12-18T07:52:21.439415+00:00",
   "net_return_pct": 1.65,
   "total_r": 1.65,
   "current_dd_pct": 1.94,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-18T07:22:14.115549+00:00",
+  "economic_news_updated_at": "2026-12-18T07:52:21.439415+00:00",
   "economic_news": [
     {
       "title": "German PPI YoY",
