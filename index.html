@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -496,7 +496,7 @@
       <button class="acc-btn active" data-acc="fp" type="button">
         <span>
           <span class="acc-title">🏛️ Portfolio #01 &bull; FundingPips</span>
-          <span class="acc-meta">Gold v11.19B + Nasdaq v11.13A &bull; 10% Static</span>
+          <span class="acc-meta">Port C-Alt (Gold M5 v03 + S3 ORB) &bull; 10% Static</span>
         </span>
         <span class="acc-tag">2-Step $5K</span>
       </button>
@@ -765,16 +765,17 @@
     const ACCOUNTS = {
       fp: {
         id: 'fp',
-        sub: 'Glass Vault v2.1 • Verified Portfolio #01 — FundingPips (XAUUSD v11.19B & NDX100 v11.13A)',
+        sub: 'Glass Vault v2.4 • Verified Portfolio #01 — FundingPips $5K (Gold M5 v03 + S3 ORB US100)',
         file: './vault_data.json',
         maxDD: 10.0,
         targetPct: 8.0,
         ddType: 'Static',
-        tier2Clear: 3.60,
+        tier2Clear: 3.50,
         soloGold: false,
-        goldTag: 'XAUUSD • v11.19B',
-        ndxTag: 'NDX100 • v11.13A',
-        trackTitle: '🎯 Phase 1 Progress Track'
+        isPortCAlt: true,
+        goldTag: 'XAUUSD • M5 ImpulsePB v03',
+        ndxTag: 'NDX100 • M5 S3 ORB v2.0',
+        trackTitle: '🎯 Phase 1 Progress Track (+8%)'
       },
       bf: {
         id: 'bf',
@@ -856,6 +857,17 @@
         s3Card.style.display = '';
         s3Btn.style.display = '';
         engGrid.classList.remove('solo-mode');
+      } else if (acc.isPortCAlt) {
+        document.getElementById('gold-name').textContent = '🥇 Gold M5 v03';
+        document.getElementById('ndx-name').textContent = '🎯 S3 ORB US100';
+        goldBtn.textContent = '🥇 Gold M5';
+        ndxBtn.textContent = '🎯 S3 ORB';
+        s3Card.style.display = 'none';
+        s3Btn.style.display = 'none';
+        ndxCard.style.display = '';
+        ndxBtn.style.display = '';
+        engGrid.classList.remove('solo-mode');
+        if (activeFilter === 'S3') activeFilter = 'ALL';
       } else {
         document.getElementById('gold-name').textContent = '🥇 Gold Scalper M1';
         document.getElementById('ndx-name').textContent = '⚡ Nasdaq Scalper M1';
@@ -971,7 +983,8 @@
         const kzEl = document.getElementById('killzone-status');
         const nextEl = document.getElementById('killzone-next');
         const isFtmo = (activeAccountId === 'ftmo');
-        const isWeekend = isFtmo
+        const isPortCAlt = Boolean(getAcc().isPortCAlt);
+        const isWeekend = (isFtmo || isPortCAlt)
           ? ((wd === 'Sat') || (wd === 'Fri' && mins >= 930) || (wd === 'Sun' && mins < 1080))
           : ((wd === 'Sat') || (wd === 'Fri' && mins >= 1020) || (wd === 'Sun' && mins < 1080));
         const solo = getAcc().soloGold;
@@ -1005,6 +1018,32 @@
             kzEl.textContent = '🌙 Asian Quiet (No Entries)';
             kzEl.style.color = 'var(--muted)';
             nextEl.textContent = 'Next: S2A + S2C Open at 02:00 NY';
+          }
+        } else if (isPortCAlt) {
+          if (isWeekend) {
+            kzEl.textContent = '🔒 Weekend Lock';
+            kzEl.style.color = 'var(--muted)';
+            nextEl.textContent = 'Fri 15:30 NY Lock • Next: Mon 08:45 NY';
+          } else if (mins >= 525 && mins < 570) {
+            kzEl.textContent = '🥇 Gold M5 Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'NY_CORE (08:45–12:00) • S3 ORB at 09:30 NY';
+          } else if (mins >= 570 && mins < 585) {
+            kzEl.textContent = '🥇 Gold + 🎯 S3 Mapping';
+            kzEl.style.color = 'var(--blue)';
+            nextEl.textContent = '15m Opening Range • Breakout at 09:45 NY';
+          } else if (mins >= 585 && mins < 720) {
+            kzEl.textContent = '🔥 Gold M5 + S3 ORB Active';
+            kzEl.style.color = 'var(--green)';
+            nextEl.textContent = 'Both Engines Live • Gold Cutoff 12:00 NY';
+          } else if (mins >= 720 && mins < 945) {
+            kzEl.textContent = '🛡️ Managing / EOD Window';
+            kzEl.style.color = 'var(--amber)';
+            nextEl.textContent = 'Gold EOD 15:45 NY • S3 EOD 15:55 NY';
+          } else {
+            kzEl.textContent = '🌙 Off-Session (No Entries)';
+            kzEl.style.color = 'var(--muted)';
+            nextEl.textContent = 'Next: Gold M5 NY_CORE at 08:45 NY';
           }
         } else {
           if (isWeekend) {
@@ -1562,6 +1601,8 @@
     function refreshFilteredViews(emptyText) {
       const labelMap = getAcc().isV2Indices
         ? { ALL: '📈 Verified 3-Sleeve Equity Curve (% Return)', GOLD: '⚡ S2A US100 Equity Curve (% Return)', NDX: '🇪🇺 S2C GER40 Equity Curve (% Return)', S3: '🎯 S3 ORB US100 Equity Curve (% Return)' }
+        : getAcc().isPortCAlt
+        ? { ALL: '📈 Verified Port C-Alt Equity Curve (% Return)', GOLD: '🥇 Gold M5 v03 Equity Curve (% Return)', NDX: '🎯 S3 ORB US100 Equity Curve (% Return)' }
         : { ALL: '📈 Verified Equity Curve (% Return)', GOLD: '🥇 Gold M1 Equity Curve (% Return)', NDX: '⚡ Nasdaq M1 Equity Curve (% Return)' };
       document.getElementById('chart-title').textContent = labelMap[activeFilter];
       renderEngineCards();
