@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:58:49.991235+00:00",
+  "updated_at": "2026-12-21T20:13:53.176269+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-21T19:41:39.580461+00:00",
+  "economic_news_updated_at": "2026-12-21T20:11:42.980287+00:00",
   "economic_news": [
     {
       "title": "German New Car Registrations MoM",
@@ -113,7 +113,7 @@
       "country": "USD",
       "date": "2026-12-22T21:30:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "-0.26",
       "previous": "-1.432"
     },
     {
@@ -321,7 +321,7 @@
       "country": "USD",
       "date": "2026-12-23T15:30:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "-0.26",
       "previous": "-2.074"
     },
     {
@@ -329,7 +329,7 @@
       "country": "USD",
       "date": "2026-12-23T15:30:00.000Z",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "1.81",
       "previous": "3.109"
     },
     {
