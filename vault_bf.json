@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:27:50.569360+00:00",
+  "updated_at": "2026-12-21T15:42:54.308885+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-21T15:11:06.700422+00:00",
+  "economic_news_updated_at": "2026-12-21T15:41:10.488394+00:00",
   "economic_news": [
-    {
-      "title": "Chicago Fed National Activity Index",
-      "country": "USD",
-      "date": "2026-12-21T13:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0"
-    },
     {
       "title": "Consumer Confidence Flash",
       "country": "EUR",
