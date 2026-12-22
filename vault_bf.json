@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:09:22.148674+00:00",
+  "updated_at": "2026-12-22T18:24:25.671712+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-22T17:44:53.733337+00:00",
+  "economic_news_updated_at": "2026-12-22T18:15:01.688171+00:00",
   "economic_news": [
     {
       "title": "52-Week Bill Auction Allotted at High",
@@ -66,7 +66,7 @@
       "date": "2026-12-22T18:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "70.87%"
     },
     {
       "title": "20-Year Bond Auction Bid-to-Cover",
@@ -74,7 +74,7 @@
       "date": "2026-12-22T18:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "2.63"
     },
     {
       "title": "20-Year Bond Auction Total Accepted",
@@ -82,7 +82,7 @@
       "date": "2026-12-22T18:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "16$"
     },
     {
       "title": "API Crude Oil Stock Change",
