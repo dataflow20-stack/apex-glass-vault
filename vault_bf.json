@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:06:12.746662+00:00",
+  "updated_at": "2026-12-22T05:21:16.241582+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-22T04:41:17.902402+00:00",
+  "economic_news_updated_at": "2026-12-22T05:11:25.487582+00:00",
   "economic_news": [
     {
       "title": "German New Car Registrations MoM",
