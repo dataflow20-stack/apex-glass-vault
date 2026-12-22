@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:29:32.353487+00:00",
+  "updated_at": "2026-12-22T16:44:36.710837+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.34,
   "current_dd_pct": 3.08,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-22T16:14:28.615432+00:00",
+  "economic_news_updated_at": "2026-12-22T16:44:36.710837+00:00",
   "economic_news": [
     {
       "title": "CB Consumer Confidence",
@@ -26,7 +26,7 @@
       "date": "2026-12-22T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "96.47%"
     },
     {
       "title": "52-Week Bill Auction Bid-to-Cover",
@@ -34,7 +34,7 @@
       "date": "2026-12-22T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "3.04"
     },
     {
       "title": "52-Week Bill Auction Total Accepted",
@@ -42,7 +42,7 @@
       "date": "2026-12-22T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "58.111$"
     },
     {
       "title": "5-Year TIPS Auction Allotted at High",
