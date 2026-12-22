@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:00:12.877001+00:00",
+  "updated_at": "2026-12-22T19:15:16.774527+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.34,
   "current_dd_pct": 3.08,
@@ -10,32 +10,8 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-22T18:45:10.143951+00:00",
+  "economic_news_updated_at": "2026-12-22T19:15:16.774527+00:00",
   "economic_news": [
-    {
-      "title": "5-Year TIPS Auction Allotted at High",
-      "country": "USD",
-      "date": "2026-12-22T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "5-Year TIPS Auction Bid-to-Cover",
-      "country": "USD",
-      "date": "2026-12-22T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "5-Year TIPS Auction Total Accepted",
-      "country": "USD",
-      "date": "2026-12-22T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
     {
       "title": "20-Year Bond Auction Allotted at High",
       "country": "USD",
@@ -328,6 +304,30 @@
       "title": "2-Year FRN Auction Total Accepted",
       "country": "USD",
       "date": "2026-12-23T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-23T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-23T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "5-Year TIPS Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-23T18:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
@@ -648,6 +648,14 @@
       "title": "EIA Crude Oil Exports Change",
       "country": "USD",
       "date": "2026-12-30T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Baker Hughes Gas Rig Count",
+      "country": "USD",
+      "date": "2026-12-30T19:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
