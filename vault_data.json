@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:57:26.834164+00:00",
+  "updated_at": "2026-12-22T09:12:31.205789+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.34,
   "current_dd_pct": 3.08,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-22T08:42:22.735630+00:00",
+  "economic_news_updated_at": "2026-12-22T09:12:31.205789+00:00",
   "economic_news": [
     {
       "title": "ADP Employment Change Weekly",
@@ -425,7 +425,7 @@
       "country": "USD",
       "date": "2026-12-28T13:30:00.000Z",
       "impact": "Medium",
-      "forecast": "-145.6$",
+      "forecast": "-146.4$",
       "previous": "-149.5$"
     },
     {
@@ -579,6 +579,14 @@
       "impact": "Medium",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "M3 Money Supply Annual Growth",
+      "country": "EUR",
+      "date": "2026-12-30T09:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "3.4%",
+      "previous": "3.6%"
     }
   ],
   "deals": [
