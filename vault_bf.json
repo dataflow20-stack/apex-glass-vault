@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:06:40.427663+00:00",
+  "updated_at": "2026-12-22T07:21:44.178395+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,16 +10,8 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-22T06:41:49.875798+00:00",
+  "economic_news_updated_at": "2026-12-22T07:11:57.726995+00:00",
   "economic_news": [
-    {
-      "title": "German New Car Registrations MoM",
-      "country": "EUR",
-      "date": "2026-12-22T05:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "-0.9%"
-    },
     {
       "title": "ADP Employment Change Weekly",
       "country": "USD",
