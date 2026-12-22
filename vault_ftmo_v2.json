@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:05:00.590466+00:00",
+  "updated_at": "2026-12-22T11:20:04.084521+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-22T10:42:55.682257+00:00",
+  "economic_news_updated_at": "2026-12-22T11:13:03.667924+00:00",
   "economic_news": [
     {
       "title": "ADP Employment Change Weekly",
