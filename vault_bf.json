@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:38:27.696546+00:00",
+  "updated_at": "2026-12-23T14:53:30.043049+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-23T14:23:11.390138+00:00",
+  "economic_news_updated_at": "2026-12-23T14:53:16.975055+00:00",
   "economic_news": [
     {
       "title": "Personal Spending MoM",
