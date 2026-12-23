@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:08:05.964566+00:00",
+  "updated_at": "2026-12-23T14:23:11.405759+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.34,
   "current_dd_pct": 3.08,
@@ -8,66 +8,10 @@
   "profit_factor": 1.02,
   "total_trades": 102,
   "damper_state": "TIER-1 SHIELD",
-  "has_open_position": false,
+  "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-23T13:53:01.786911+00:00",
+  "economic_news_updated_at": "2026-12-23T14:23:11.390138+00:00",
   "economic_news": [
-    {
-      "title": "MBA 5/1 ARM Contract Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.15%"
-    },
-    {
-      "title": "MBA 5/1 ARM Effective Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.56%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Contract Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.59%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Effective Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.83%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Points",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.97%"
-    },
-    {
-      "title": "MBA 30-Year Mortgage Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "7.32%"
-    },
-    {
-      "title": "MBA 5/1 ARM Points",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "1.1%"
-    },
     {
       "title": "Personal Spending MoM",
       "country": "USD",
