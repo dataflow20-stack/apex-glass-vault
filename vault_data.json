@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:08:20.341498+00:00",
+  "updated_at": "2026-12-23T15:23:24.397233+00:00",
   "net_return_pct": 0.51,
   "total_r": 0.34,
   "current_dd_pct": 3.08,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-23T14:53:16.975055+00:00",
+  "economic_news_updated_at": "2026-12-23T15:23:24.397233+00:00",
   "economic_news": [
     {
       "title": "Personal Spending MoM",
@@ -146,7 +146,7 @@
       "date": "2026-12-23T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "0.65",
-      "previous": "0.701"
+      "previous": "0.632"
     },
     {
       "title": "New Home Sales MoM",
@@ -154,7 +154,7 @@
       "date": "2026-12-23T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": "14.2%"
+      "previous": "2.8%"
     },
     {
       "title": "EIA Ethanol Production",
