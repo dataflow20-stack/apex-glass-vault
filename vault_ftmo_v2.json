@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:38:42.041582+00:00",
+  "updated_at": "2026-12-23T16:53:44.378156+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-23T16:23:36.657413+00:00",
+  "economic_news_updated_at": "2026-12-23T16:53:43.058348+00:00",
   "economic_news": [
     {
       "title": "New Home Sales",
@@ -74,7 +74,7 @@
       "date": "2026-12-23T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "57.1%"
     },
     {
       "title": "2-Year FRN Auction Bid-to-Cover",
@@ -82,7 +82,7 @@
       "date": "2026-12-23T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "2.87"
     },
     {
       "title": "2-Year FRN Auction Total Accepted",
@@ -90,7 +90,7 @@
       "date": "2026-12-23T16:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "28.0001$"
     },
     {
       "title": "5-Year TIPS Auction Allotted at High",
@@ -451,6 +451,30 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "181"
+    },
+    {
+      "title": "4-Week Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-31T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-31T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-31T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "deals": [
