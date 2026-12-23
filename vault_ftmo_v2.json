@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:08:11.733157+00:00",
+  "updated_at": "2026-12-23T14:23:14.553026+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,64 +10,8 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-23T13:53:01.786911+00:00",
+  "economic_news_updated_at": "2026-12-23T14:23:11.390138+00:00",
   "economic_news": [
-    {
-      "title": "MBA 5/1 ARM Contract Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.15%"
-    },
-    {
-      "title": "MBA 5/1 ARM Effective Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.56%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Contract Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.59%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Effective Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "6.83%"
-    },
-    {
-      "title": "MBA 15-Year Mortgage Points",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "0.97%"
-    },
-    {
-      "title": "MBA 30-Year Mortgage Rate",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "7.32%"
-    },
-    {
-      "title": "MBA 5/1 ARM Points",
-      "country": "USD",
-      "date": "2026-12-23T12:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "1.1%"
-    },
     {
       "title": "Personal Spending MoM",
       "country": "USD",
