@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:09:28.574998+00:00",
+  "updated_at": "2026-12-23T20:24:32.472584+00:00",
   "net_return_pct": -0.01,
   "total_r": -0.01,
   "current_dd_pct": 3.6,
@@ -10,32 +10,8 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-23T19:54:25.656635+00:00",
+  "economic_news_updated_at": "2026-12-23T20:24:32.472584+00:00",
   "economic_news": [
-    {
-      "title": "5-Year TIPS Auction Allotted at High",
-      "country": "USD",
-      "date": "2026-12-23T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "68.33%"
-    },
-    {
-      "title": "5-Year TIPS Auction Bid-to-Cover",
-      "country": "USD",
-      "date": "2026-12-23T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "2.41"
-    },
-    {
-      "title": "5-Year TIPS Auction Total Accepted",
-      "country": "USD",
-      "date": "2026-12-23T18:00:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "26$"
-    },
     {
       "title": "Baker Hughes Gas Rig Count",
       "country": "USD",
