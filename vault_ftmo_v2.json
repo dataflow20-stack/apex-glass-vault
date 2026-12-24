@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:20:15.372232+00:00",
+  "updated_at": "2026-12-24T16:35:18.100441+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-24T15:59:11.232812+00:00",
+  "economic_news_updated_at": "2026-12-24T16:29:17.467220+00:00",
   "economic_news": [
     {
       "title": "4-Week Bill Auction Allotted at High",
