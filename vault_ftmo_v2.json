@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:01:58.997060+00:00",
+  "updated_at": "2026-12-25T00:17:02.574443+00:00",
   "net_return_pct": 0.87,
   "total_r": 0.5,
   "current_dd_pct": 1.52,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-24T23:31:06.336021+00:00",
+  "economic_news_updated_at": "2026-12-25T00:01:14.376779+00:00",
   "economic_news": [
     {
       "title": "Retail Inventories Ex Autos MoM Adv",
