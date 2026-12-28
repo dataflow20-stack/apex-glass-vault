@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:55:45.575278+00:00",
+  "updated_at": "2026-12-28T16:10:50.667928+00:00",
   "net_return_pct": -0.4,
   "total_r": -0.27,
   "current_dd_pct": 3.99,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-28T15:40:41.939979+00:00",
+  "economic_news_updated_at": "2026-12-28T16:10:50.667928+00:00",
   "economic_news": [
     {
       "title": "Dallas Fed Manufacturing Index",
@@ -19,30 +19,6 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "6.8"
-    },
-    {
-      "title": "3-Month Bill Auction Allotted at High",
-      "country": "USD",
-      "date": "2026-12-28T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "3-Month Bill Auction Bid-to-Cover",
-      "country": "USD",
-      "date": "2026-12-28T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    },
-    {
-      "title": "3-Month Bill Auction Total Accepted",
-      "country": "USD",
-      "date": "2026-12-28T16:30:00.000Z",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "6-Month Bill Auction Allotted at High",
@@ -110,6 +86,30 @@
     },
     {
       "title": "5-Year Note Auction Total Accepted",
+      "country": "USD",
+      "date": "2026-12-28T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2026-12-28T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2026-12-28T18:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Total Accepted",
       "country": "USD",
       "date": "2026-12-28T18:00:00.000Z",
       "impact": "Medium",
