@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:40:19.760929+00:00",
+  "updated_at": "2026-12-28T21:55:24.045158+00:00",
   "net_return_pct": -0.17,
   "total_r": -0.11,
   "current_dd_pct": 3.75,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-28T21:25:16.289007+00:00",
+  "economic_news_updated_at": "2026-12-28T21:55:24.045158+00:00",
   "economic_news": [
     {
       "title": "S&P/Case-Shiller 20-City Home Price MoM s.a",
@@ -427,6 +427,14 @@
       "impact": "High",
       "forecast": "55.1",
       "previous": "55.4"
+    },
+    {
+      "title": "API Crude Oil Stock Change",
+      "country": "USD",
+      "date": "2027-01-05T21:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "deals": [
