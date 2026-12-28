@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:54:55.670251+00:00",
+  "updated_at": "2026-12-28T13:10:00.219175+00:00",
   "net_return_pct": -0.4,
   "total_r": -0.27,
   "current_dd_pct": 3.99,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-28T12:39:52.221325+00:00",
+  "economic_news_updated_at": "2026-12-28T13:10:00.219175+00:00",
   "economic_news": [
     {
       "title": "Retail Inventories Ex Autos MoM Adv",
@@ -33,7 +33,7 @@
       "country": "USD",
       "date": "2026-12-28T13:30:00.000Z",
       "impact": "Medium",
-      "forecast": "-148$",
+      "forecast": "-147.2$",
       "previous": "-149.5$"
     },
     {
@@ -257,7 +257,7 @@
       "country": "USD",
       "date": "2026-12-30T14:45:00.000Z",
       "impact": "Medium",
-      "forecast": "55.9",
+      "forecast": "56",
       "previous": "57.4"
     },
     {
@@ -507,6 +507,46 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "-0.5%"
+    },
+    {
+      "title": "German Inflation Rate MoM Prel",
+      "country": "EUR",
+      "date": "2027-01-05T13:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "0.3%",
+      "previous": "-0.5%"
+    },
+    {
+      "title": "German Inflation Rate YoY Prel",
+      "country": "EUR",
+      "date": "2027-01-05T13:00:00.000Z",
+      "impact": "High",
+      "forecast": "2.9%",
+      "previous": "2.6%"
+    },
+    {
+      "title": "German HICP Prel",
+      "country": "EUR",
+      "date": "2027-01-05T13:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "103.2"
+    },
+    {
+      "title": "German Consumer Price Index Final",
+      "country": "EUR",
+      "date": "2027-01-05T13:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "125.9"
+    },
+    {
+      "title": "German HICP Final",
+      "country": "EUR",
+      "date": "2027-01-05T13:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "103.2"
     }
   ],
   "deals": [
