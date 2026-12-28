@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:23:57.232516+00:00",
+  "updated_at": "2026-12-28T09:39:01.544791+00:00",
   "net_return_pct": -0.01,
   "total_r": -0.01,
   "current_dd_pct": 3.6,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-28T09:08:53.728807+00:00",
+  "economic_news_updated_at": "2026-12-28T09:39:01.544791+00:00",
   "economic_news": [
     {
       "title": "Retail Inventories Ex Autos MoM Adv",
