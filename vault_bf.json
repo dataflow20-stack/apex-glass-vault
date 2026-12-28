@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:16:36.982938+00:00",
+  "updated_at": "2026-12-28T00:36:42.771063+00:00",
   "net_return_pct": -5.12,
   "total_r": -7.88,
   "current_dd_pct": 5.12,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-4 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "https://t.me/ApexQuantVault",
-  "economic_news_updated_at": "2026-12-25T01:01:31.198474+00:00",
+  "economic_news_updated_at": "2026-12-28T00:36:42.552320+00:00",
   "economic_news": [
     {
       "title": "Retail Inventories Ex Autos MoM Adv",
@@ -261,6 +261,22 @@
       "previous": "57.4"
     },
     {
+      "title": "EIA Ethanol Production",
+      "country": "USD",
+      "date": "2026-12-30T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1190"
+    },
+    {
+      "title": "EIA Ethanol Stocks",
+      "country": "USD",
+      "date": "2026-12-30T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "24580"
+    },
+    {
       "title": "EIA Crude Oil Stocks Change",
       "country": "USD",
       "date": "2026-12-30T15:30:00.000Z",
@@ -355,6 +371,62 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "2.43"
+    },
+    {
+      "title": "Sentix Investor Confidence",
+      "country": "EUR",
+      "date": "2027-01-04T09:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "1",
+      "previous": "0.7"
+    },
+    {
+      "title": "3-Month Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "3-Month Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "6-Month Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2027-01-04T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "deals": [
