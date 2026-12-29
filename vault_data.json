@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:46:54.537604+00:00",
+  "updated_at": "2026-12-29T22:01:58.818248+00:00",
   "net_return_pct": 0.74,
   "total_r": 0.49,
   "current_dd_pct": 2.85,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-29T21:31:50.536838+00:00",
+  "economic_news_updated_at": "2026-12-29T22:01:58.818248+00:00",
   "economic_news": [
     {
       "title": "API Crude Oil Stock Change",
@@ -338,7 +338,7 @@
       "date": "2027-01-05T21:30:00.000Z",
       "impact": "Medium",
       "forecast": "",
-      "previous": ""
+      "previous": "8.508"
     },
     {
       "title": "Core Inflation Rate YoY Flash",
