@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:44:51.054136+00:00",
+  "updated_at": "2026-12-29T14:59:55.092249+00:00",
   "net_return_pct": -0.17,
   "total_r": -0.11,
   "current_dd_pct": 3.75,
@@ -8,9 +8,9 @@
   "profit_factor": 0.99,
   "total_trades": 105,
   "damper_state": "TIER-1 SHIELD",
-  "has_open_position": false,
+  "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-29T14:29:47.669379+00:00",
+  "economic_news_updated_at": "2026-12-29T14:59:55.076626+00:00",
   "economic_news": [
     {
       "title": "S&P/Case-Shiller 20-City Home Price MoM s.a",
