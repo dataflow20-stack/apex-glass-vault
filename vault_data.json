@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:13:39.664199+00:00",
+  "updated_at": "2026-12-29T10:28:44.099709+00:00",
   "net_return_pct": -0.17,
   "total_r": -0.11,
   "current_dd_pct": 3.75,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-29T09:58:35.832659+00:00",
+  "economic_news_updated_at": "2026-12-29T10:28:44.099709+00:00",
   "economic_news": [
     {
       "title": "S&P/Case-Shiller 20-City Home Price MoM s.a",
@@ -379,6 +379,30 @@
       "impact": "Medium",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Core Inflation Rate YoY Flash",
+      "country": "EUR",
+      "date": "2027-01-06T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "2.4%",
+      "previous": "2.4%"
+    },
+    {
+      "title": "Core Inflation Rate MoM Flash",
+      "country": "EUR",
+      "date": "2027-01-06T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-0.7%"
+    },
+    {
+      "title": "Inflation Rate YoY Flash",
+      "country": "EUR",
+      "date": "2027-01-06T10:00:00.000Z",
+      "impact": "High",
+      "forecast": "3.7%",
+      "previous": "3.7%"
     }
   ],
   "deals": [
