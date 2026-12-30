@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T10:50:25.441483+00:00",
-  "net_return_pct": 0.74,
-  "total_r": 0.49,
-  "current_dd_pct": 2.85,
+  "updated_at": "2026-12-30T11:04:05.914629+00:00",
+  "net_return_pct": 0.44,
+  "total_r": 0.29,
+  "current_dd_pct": 3.15,
   "max_dd_pct": 5.55,
-  "win_rate_pct": 47.7,
-  "profit_factor": 1.03,
-  "total_trades": 107,
-  "damper_state": "NORMAL",
-  "has_open_position": true,
+  "win_rate_pct": 47.2,
+  "profit_factor": 1.01,
+  "total_trades": 108,
+  "damper_state": "TIER-1 SHIELD",
+  "has_open_position": false,
   "telegram_channel_url": "",
   "economic_news_updated_at": "2026-12-30T10:35:21.763735+00:00",
   "economic_news": [
@@ -1504,6 +1504,15 @@
       "type": "SELL",
       "pct": 0.52,
       "r_mult": 0.35
+    },
+    {
+      "date": "2026-12-30",
+      "time": "12-30 11:04",
+      "engine": "\ud83c\uddea\ud83c\uddfa GER30 Xetra v03",
+      "symbol": "GER40",
+      "type": "BUY",
+      "pct": -0.3,
+      "r_mult": -0.2
     }
   ]
 }
