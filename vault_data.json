@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:21:56.094128+00:00",
+  "updated_at": "2026-12-30T16:37:01.918072+00:00",
   "net_return_pct": 0.44,
   "total_r": 0.29,
   "current_dd_pct": 3.15,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-30T16:06:51.705093+00:00",
+  "economic_news_updated_at": "2026-12-30T16:37:01.918072+00:00",
   "economic_news": [
     {
       "title": "Chicago PMI",
@@ -587,6 +587,30 @@
       "impact": "High",
       "forecast": "55.2",
       "previous": "55.8"
+    },
+    {
+      "title": "4-Week Bill Auction Allotted at High",
+      "country": "USD",
+      "date": "2027-01-07T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Bid-to-Cover",
+      "country": "USD",
+      "date": "2027-01-07T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "4-Week Bill Auction Total Accepted",
+      "country": "USD",
+      "date": "2027-01-07T16:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "deals": [
