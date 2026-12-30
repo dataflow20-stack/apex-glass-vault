@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:50:09.393002+00:00",
+  "updated_at": "2026-12-30T10:05:13.777686+00:00",
   "net_return_pct": 0.74,
   "total_r": 0.49,
   "current_dd_pct": 2.85,
@@ -10,7 +10,7 @@
   "damper_state": "NORMAL",
   "has_open_position": true,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-30T09:35:05.659982+00:00",
+  "economic_news_updated_at": "2026-12-30T10:05:13.777686+00:00",
   "economic_news": [
     {
       "title": "M3 Money Supply Annual Growth",
@@ -507,6 +507,38 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "9.26"
+    },
+    {
+      "title": "Business Confidence Index",
+      "country": "EUR",
+      "date": "2027-01-07T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-0.01"
+    },
+    {
+      "title": "Economic Sentiment",
+      "country": "EUR",
+      "date": "2027-01-07T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "96",
+      "previous": "95.8"
+    },
+    {
+      "title": "Selling Price Expectations",
+      "country": "EUR",
+      "date": "2027-01-07T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "25"
+    },
+    {
+      "title": "Unemployment Rate",
+      "country": "EUR",
+      "date": "2027-01-07T10:00:00.000Z",
+      "impact": "Medium",
+      "forecast": "6.6%",
+      "previous": "6.6%"
     }
   ],
   "deals": [
