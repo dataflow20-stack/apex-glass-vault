@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:23:58.074321+00:00",
+  "updated_at": "2026-12-30T22:39:03.467188+00:00",
   "net_return_pct": 0.44,
   "total_r": 0.29,
   "current_dd_pct": 3.15,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-30T22:08:54.054898+00:00",
+  "economic_news_updated_at": "2026-12-30T22:39:03.467188+00:00",
   "economic_news": [
     {
       "title": "USDA Pork Net Export Sales",
@@ -355,6 +355,14 @@
       "impact": "Medium",
       "forecast": "45",
       "previous": "76"
+    },
+    {
+      "title": "EIA Ethanol Production",
+      "country": "USD",
+      "date": "2027-01-06T15:30:00.000Z",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "1125"
     },
     {
       "title": "EIA Ethanol Stocks",
