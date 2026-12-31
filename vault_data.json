@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:38:35.637185+00:00",
+  "updated_at": "2026-12-31T12:53:40.321133+00:00",
   "net_return_pct": 0.44,
   "total_r": 0.29,
   "current_dd_pct": 3.15,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-31T12:23:31.955745+00:00",
+  "economic_news_updated_at": "2026-12-31T12:53:40.321133+00:00",
   "economic_news": [
     {
       "title": "USDA Pork Net Export Sales",
@@ -201,7 +201,7 @@
       "country": "EUR",
       "date": "2027-01-05T13:00:00.000Z",
       "impact": "Medium",
-      "forecast": "0.25%",
+      "forecast": "0.2%",
       "previous": "-0.5%"
     },
     {
@@ -209,7 +209,7 @@
       "country": "EUR",
       "date": "2027-01-05T13:00:00.000Z",
       "impact": "High",
-      "forecast": "2.9%",
+      "forecast": "2.85%",
       "previous": "2.6%"
     },
     {
@@ -241,7 +241,7 @@
       "country": "USD",
       "date": "2027-01-05T15:00:00.000Z",
       "impact": "High",
-      "forecast": "7.75",
+      "forecast": "7.74",
       "previous": "7.739"
     },
     {
@@ -257,7 +257,7 @@
       "country": "USD",
       "date": "2027-01-05T15:00:00.000Z",
       "impact": "High",
-      "forecast": "55.1",
+      "forecast": "55",
       "previous": "55.4"
     },
     {
@@ -353,7 +353,7 @@
       "country": "USD",
       "date": "2027-01-06T13:15:00.000Z",
       "impact": "Medium",
-      "forecast": "45",
+      "forecast": "43",
       "previous": "76"
     },
     {
@@ -497,7 +497,7 @@
       "country": "USD",
       "date": "2027-01-07T13:30:00.000Z",
       "impact": "Medium",
-      "forecast": "-117.1$",
+      "forecast": "-118.8$",
       "previous": "-120.3$"
     },
     {
@@ -537,7 +537,7 @@
       "country": "USD",
       "date": "2027-01-07T15:00:00.000Z",
       "impact": "Medium",
-      "forecast": "-0.5%",
+      "forecast": "-0.8%",
       "previous": "1%"
     },
     {
@@ -545,7 +545,7 @@
       "country": "USD",
       "date": "2027-01-07T15:00:00.000Z",
       "impact": "High",
-      "forecast": "55.2",
+      "forecast": "55",
       "previous": "55.8"
     },
     {
@@ -585,7 +585,7 @@
       "country": "EUR",
       "date": "2027-01-08T07:00:00.000Z",
       "impact": "High",
-      "forecast": "",
+      "forecast": "12.6\u20ac",
       "previous": "11.9\u20ac"
     },
     {
