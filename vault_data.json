@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:25:13.082612+00:00",
+  "updated_at": "2026-12-31T02:40:17.552787+00:00",
   "net_return_pct": 0.44,
   "total_r": 0.29,
   "current_dd_pct": 3.15,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-31T02:10:09.404981+00:00",
+  "economic_news_updated_at": "2026-12-31T02:40:17.552787+00:00",
   "economic_news": [
     {
       "title": "USDA Pork Net Export Sales",
