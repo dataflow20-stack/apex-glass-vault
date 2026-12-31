@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:56:41.920642+00:00",
+  "updated_at": "2026-12-31T08:11:46.086096+00:00",
   "net_return_pct": 0.44,
   "total_r": 0.29,
   "current_dd_pct": 3.15,
@@ -10,7 +10,7 @@
   "damper_state": "TIER-1 SHIELD",
   "has_open_position": false,
   "telegram_channel_url": "",
-  "economic_news_updated_at": "2026-12-31T07:41:38.533817+00:00",
+  "economic_news_updated_at": "2026-12-31T08:11:46.070470+00:00",
   "economic_news": [
     {
       "title": "USDA Pork Net Export Sales",
@@ -39,7 +39,7 @@
     {
       "title": "4-Week Bill Auction Allotted at High",
       "country": "USD",
-      "date": "2026-12-31T16:30:00.000Z",
+      "date": "2026-12-31T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
@@ -47,7 +47,7 @@
     {
       "title": "4-Week Bill Auction Bid-to-Cover",
       "country": "USD",
-      "date": "2026-12-31T16:30:00.000Z",
+      "date": "2026-12-31T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
@@ -55,7 +55,7 @@
     {
       "title": "4-Week Bill Auction Total Accepted",
       "country": "USD",
-      "date": "2026-12-31T16:30:00.000Z",
+      "date": "2026-12-31T15:00:00.000Z",
       "impact": "Medium",
       "forecast": "",
       "previous": ""
